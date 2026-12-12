@@ -1,0 +1,193 @@
+
+/* ========================================
+   THE TREEHOUSE
+   Homepage Styles
+   ======================================== */
+
+
+/* ========================================
+   HERO SECTION
+   ======================================== */
+
+.home-hero {
+    position: relative;
+
+    padding-block: var(--space-8);
+
+    background:
+        radial-gradient(
+            ellipse at top right,
+            rgba(237, 160, 194, 0.09),
+            transparent 65%
+        );
+
+    border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    max-width: 800px;
+}
+
+.hero-content h1 {
+    margin-bottom: var(--space-5);
+
+    font-size: clamp(2.25rem, 6vw, 4rem);
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+}
+
+.hero-description {
+    max-width: 650px;
+
+    margin-bottom: var(--space-6);
+
+    color: var(--color-text-muted);
+    font-size: var(--font-md);
+    line-height: 1.8;
+}
+
+.hero-content .button-group {
+    width: 100%;
+}
+
+
+/* ========================================
+   INTERESTS SECTION
+   ======================================== */
+
+.home-interest-card {
+    transition:
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.home-interest-card:hover,
+.home-interest-card:focus-within {
+    border-color: var(--color-primary);
+    box-shadow: var(--shadow-md);
+}
+
+.home-interest-card .card-image {
+    aspect-ratio: 16 / 9;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-bottom: 1px solid var(--color-border);
+}
+
+.home-interest-card .card-body {
+    gap: var(--space-3);
+}
+
+.home-interest-card .card-description {
+    font-size: var(--font-base);
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   COMMUNITY SECTION
+   ======================================== */
+
+.community-panel {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+
+    padding: var(--space-5);
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--color-surface),
+            var(--color-surface-accent)
+        );
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+.community-content {
+    max-width: 650px;
+}
+
+.community-content h2 {
+    margin-bottom: var(--space-3);
+}
+
+.community-content p {
+    margin-bottom: 0;
+
+    color: var(--color-text-muted);
+}
+
+
+/* ========================================
+   RESPONSIVE HOMEPAGE
+   Mobile-First Enhancements
+   ======================================== */
+
+
+/* Tablets */
+
+@media (min-width: 641px) {
+
+    .home-hero {
+        padding-block: 5rem;
+    }
+
+    .hero-content .button-group {
+        width: auto;
+    }
+
+    .community-panel {
+        padding: var(--space-6);
+    }
+}
+
+
+/* Laptops and desktops */
+
+@media (min-width: 1025px) {
+
+    .home-hero {
+        padding-block: 6rem;
+    }
+
+    .hero-description {
+        font-size: var(--font-lg);
+    }
+
+    .community-panel {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+
+        gap: var(--space-6);
+        padding: var(--space-7);
+    }
+
+    .community-content {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .community-panel .button-group {
+        flex-shrink: 0;
+    }
+}
+
+
+/* Larger desktop displays */
+
+@media (min-width: 1201px) {
+
+    .home-hero {
+        padding-block: 7rem;
+    }
+}

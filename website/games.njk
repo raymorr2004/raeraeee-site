@@ -1,0 +1,205 @@
+---
+title: Games
+permalink: /games.html
+eyebrow: Gaming at the Treehouse
+heading: My games.
+description: From competitive matches to relaxing adventures, here are some of the games I enjoy playing.
+---
+
+{% extends "base.njk" %}
+
+
+{% block styles %}
+
+    <link rel="stylesheet" href="/assets/css/pages/games.css">
+
+{% endblock %}
+
+
+{% block content %}
+
+
+{% include "page-header.njk" %}
+
+
+<!-- ========================================
+     GAME COLLECTION
+     ======================================== -->
+
+<section class="section games-collection">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                My gaming collection
+            </span>
+
+            <h2>What I play.</h2>
+
+            <p>
+                Whether I'm streaming, playing competitively,
+                or relaxing with friends, these are some of
+                the games I enjoy spending time in.
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-4">
+
+            {% for game in games %}
+
+                <article class="card game-card" id="{{ game.id }}">
+
+                    <div class="card-body">
+
+
+                        <!-- Game Identity -->
+
+                        <div class="game-identity">
+
+                            <img
+                                src="/assets/img/gameicons/{{ game.icon }}"
+                                alt=""
+                                class="game-icon"
+                                width="96"
+                                height="96"
+                                loading="lazy"
+                                decoding="async"
+                            >
+
+                            <h3 class="game-title">
+                                {{ game.name }}
+                            </h3>
+
+                            <span class="game-genre">
+                                {{ game.genre }}
+                            </span>
+
+                        </div>
+
+
+                        <!-- Game Information -->
+
+                        <dl class="game-details">
+
+                            <div class="game-detail">
+
+                                <dt>Developer</dt>
+
+                                <dd>{{ game.developer }}</dd>
+
+                            </div>
+
+                            <div class="game-detail">
+
+                                <dt>In-game name</dt>
+
+                                <dd>{{ game.username }}</dd>
+
+                            </div>
+
+                        </dl>
+
+
+                        <!-- Game Website -->
+
+                        <div class="game-actions">
+
+                            <a
+                                href="{{ game.website }}"
+                                class="btn btn-secondary btn-block"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="{{ game.name }} — {{ game.websiteLabel }}"
+                            >
+
+                                {{ game.websiteLabel }}
+
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    aria-hidden="true"
+                                >
+                                    <path d="M13 5h6v6"></path>
+                                    <path d="M19 5l-9 9"></path>
+                                    <path d="M19 13v6H5V5h6"></path>
+                                </svg>
+
+                            </a>
+
+                        </div>
+
+
+                    </div>
+
+                </article>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     GAMING COMMUNITY
+     ======================================== -->
+
+<section class="section-compact games-community">
+
+    <div class="container">
+
+        <div class="games-community-panel">
+
+            <div class="games-community-content">
+
+                <span class="eyebrow">
+                    Always something new
+                </span>
+
+                <h2>My interests are always evolving. &#9825;</h2>
+
+                <p>
+                    I'm always discovering new games and revisiting
+                    old favorites, so this collection may change
+                    from time to time. If we share an interest
+                    in any of these games, feel free to come
+                    hang out!
+                </p>
+
+            </div>
+
+            <div class="button-group">
+
+                <a
+                    href="https://www.twitch.tv/rae_raeee_"
+                    class="btn btn-primary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Find me on Twitch
+                </a>
+
+                <a href="/socials.html" class="btn btn-secondary">
+                    Find my socials
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+{% endblock %}

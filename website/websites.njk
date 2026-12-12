@@ -1,0 +1,779 @@
+---
+title: Websites
+permalink: /websites.html
+eyebrow: Your own corner of the internet
+heading: Custom websites.
+description: Websites designed around your content, style, audience, and goals.
+
+websiteTypes:
+    - name: Personal & Creator Websites
+      icon: heart
+      description: Websites for streamers, creators, artists, communities, and personal projects.
+      examples:
+          - Content and social platforms
+          - Streaming schedules
+          - Personal projects and portfolios
+          - Community and support links
+
+    - name: Business Websites
+      icon: building
+      description: Professional websites for small businesses, organizations, services, and local operations.
+      examples:
+          - Service and product information
+          - Contact pages and FAQs
+          - Galleries and staff information
+          - External booking and ordering links
+
+    - name: Portfolio Websites
+      icon: briefcase
+      description: Portfolio-focused websites designed to showcase your work clearly and professionally.
+      examples:
+          - Development projects
+          - Art and creative work
+          - Photography and design
+          - Completed project galleries
+
+    - name: Custom Website Projects
+      icon: code
+      description: Larger or more specialized websites with functionality designed around your individual requirements.
+      examples:
+          - Interactive components
+          - Custom JavaScript
+          - Forms and calendars
+          - Embedded tools and integrations
+
+websiteFeatures:
+    - name: Responsive Design
+      icon: smartphone
+      description: Layouts designed to work across phones, tablets, laptops, and desktop screens.
+
+    - name: Custom Styling
+      icon: palette
+      description: Colors, typography, navigation, layouts, and visual elements designed around your preferred style or branding.
+
+    - name: Interactive Features
+      icon: cursor
+      description: Dropdowns, expandable sections, image sliders, forms, calendars, and other interactive elements where appropriate.
+
+    - name: Organized Project Files
+      icon: folder
+      description: Clean file organization for HTML, CSS, JavaScript, images, and other website assets.
+
+    - name: Setup Assistance
+      icon: globe
+      description: Guidance with publishing your website, connecting a domain, and setting up hosting when needed.
+
+    - name: Revisions
+      icon: refresh
+      description: Included revisions depend on the size and scope of the project and will be discussed before development begins.
+
+websiteProcess:
+    - number: "01"
+      name: Tell me about the site
+      description: Explain what the website is for, who will use it, and what pages or features you expect it to have.
+
+    - number: "02"
+      name: Share your style
+      description: We'll discuss colors, branding, images, layouts, examples you like, and how you want the finished website to feel.
+
+    - number: "03"
+      name: Scope & quote
+      description: Once the requirements are clear, I'll outline the expected scope, price, and estimated completion time.
+
+    - number: "04"
+      name: Development
+      description: I'll build the website and test its layout and functionality across different screen sizes.
+
+    - number: "05"
+      name: Review
+      description: You'll have an opportunity to review the website and request changes covered by the agreed project scope.
+
+    - number: "06"
+      name: Handoff
+      description: You'll receive the finished website files and any documentation or setup information included in the project.
+
+websiteFaq:
+    - question: How many pages can my website have?
+      answer: There is no fixed page limit. The number of pages is part of the project scope and affects the final quote.
+
+    - question: Will my website work on phones?
+      answer: Yes. Responsive design is an important part of how I build websites. Layouts are designed to adapt to different screen sizes rather than only working on desktop.
+
+    - question: Do you provide hosting?
+      answer: I provide the website files, but ongoing hosting and domain costs remain the client's responsibility. I can help guide you through deployment and domain setup when needed.
+
+    - question: Can you add forms or booking systems?
+      answer: Yes, depending on the project. In some cases, I may recommend using an established third-party service rather than building a sensitive or complex backend system from scratch.
+
+    - question: Can you update an existing website?
+      answer: Possibly. I'll need to review the existing project first to determine how it was built and whether I'm comfortable modifying it.
+
+    - question: Can I request changes while you're building it?
+      answer: Yes. Reasonable revisions within the agreed project scope can be discussed during development. Significant new features or major changes may require an updated quote.
+
+    - question: Do I receive the source files?
+      answer: Yes. Once the website is completed and paid for, you'll receive the finished project files.
+---
+
+{% extends "base.njk" %}
+
+
+{% block styles %}
+
+    <link rel="stylesheet" href="/assets/css/pages/websites.css">
+
+{% endblock %}
+
+
+{% block content %}
+
+
+{% include "page-header.njk" %}
+
+
+<!-- ========================================
+     REUSABLE PAGE ICONS
+     ======================================== -->
+
+{% macro websiteIcon(name) %}
+
+    <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+    >
+
+        {% if name == "heart" %}
+
+            <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"></path>
+
+        {% elif name == "building" %}
+
+            <rect x="4" y="3" width="16" height="18" rx="2"></rect>
+            <path d="M9 21v-5h6v5"></path>
+            <path d="M9 7h.01M15 7h.01M9 11h.01M15 11h.01"></path>
+
+        {% elif name == "briefcase" %}
+
+            <rect x="3" y="7" width="18" height="14" rx="2"></rect>
+            <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+            <path d="M3 13h18"></path>
+
+        {% elif name == "code" %}
+
+            <path d="m8 6-6 6 6 6"></path>
+            <path d="m16 6 6 6-6 6"></path>
+            <path d="m14 4-4 16"></path>
+
+        {% elif name == "smartphone" %}
+
+            <rect x="6" y="2" width="12" height="20" rx="2"></rect>
+            <path d="M12 18h.01"></path>
+
+        {% elif name == "palette" %}
+
+            <path d="M12 3a9 9 0 1 0 0 18h1.5a2 2 0 0 0 1.5-3.3 2 2 0 0 1 1.5-3.2H19a2 2 0 0 0 2-2A9 9 0 0 0 12 3Z"></path>
+            <path d="M7 11h.01M10 7h.01M15 7h.01M18 11h.01"></path>
+
+        {% elif name == "cursor" %}
+
+            <path d="m4 4 7 17 3-7 7-3L4 4Z"></path>
+            <path d="m14 14 6 6"></path>
+
+        {% elif name == "folder" %}
+
+            <path d="M3 7a2 2 0 0 1 2-2h4l3 3h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"></path>
+
+        {% elif name == "globe" %}
+
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M3 12h18"></path>
+            <ellipse cx="12" cy="12" rx="4" ry="9"></ellipse>
+
+        {% elif name == "refresh" %}
+
+            <path d="M20 7v5h-5"></path>
+            <path d="M4 17v-5h5"></path>
+            <path d="M6 8a7 7 0 0 1 12-2l2 6"></path>
+            <path d="M18 16a7 7 0 0 1-12 2l-2-6"></path>
+
+        {% elif name == "server" %}
+
+            <rect x="3" y="3" width="18" height="8" rx="2"></rect>
+            <rect x="3" y="13" width="18" height="8" rx="2"></rect>
+            <path d="M7 7h.01M7 17h.01"></path>
+
+        {% endif %}
+
+    </svg>
+
+{% endmacro %}
+
+
+<!-- ========================================
+     WEBSITE TYPES
+     ======================================== -->
+
+<section class="section website-types" id="website-types">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Website development
+            </span>
+
+            <h2>What I can build.</h2>
+
+            <p>
+                Whether you're building a home for your content,
+                showcasing your work, or establishing an online
+                presence for a business, your website should
+                reflect what you're trying to accomplish.
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-2">
+
+            {% for type in websiteTypes %}
+
+                <article class="card website-type-card">
+
+                    <div class="card-body">
+
+                        <div class="card-icon">
+
+                            {{ websiteIcon(type.icon) }}
+
+                        </div>
+
+                        <h3 class="card-title">
+                            {{ type.name }}
+                        </h3>
+
+                        <p class="card-description">
+                            {{ type.description }}
+                        </p>
+
+                        <ul class="website-example-list">
+
+                            {% for example in type.examples %}
+
+                                <li>{{ example }}</li>
+
+                            {% endfor %}
+
+                        </ul>
+
+                    </div>
+
+                </article>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     WEBSITE FEATURES
+     ======================================== -->
+
+<section class="section website-features" id="included">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                What can be included
+            </span>
+
+            <h2>Built with your needs in mind.</h2>
+
+            <p>
+                Every website is different, but these are
+                some of the features and services that can
+                be included in your project.
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-3">
+
+            {% for feature in websiteFeatures %}
+
+                <article class="card website-feature-card">
+
+                    <div class="card-body">
+
+                        <div class="card-icon">
+
+                            {{ websiteIcon(feature.icon) }}
+
+                        </div>
+
+                        <h3 class="card-title">
+                            {{ feature.name }}
+                        </h3>
+
+                        <p class="card-description">
+                            {{ feature.description }}
+                        </p>
+
+                    </div>
+
+                </article>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     DEVELOPMENT PROCESS
+     ======================================== -->
+
+<section class="section website-process" id="process">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                How it works
+            </span>
+
+            <h2>From idea to website.</h2>
+
+            <p>
+                I like to understand the project before
+                deciding what it should cost or how long
+                it should take.
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-3">
+
+            {% for step in websiteProcess %}
+
+                <article class="card website-process-card">
+
+                    <div class="card-body">
+
+                        <span class="website-step-number">
+                            {{ step.number }}
+                        </span>
+
+                        <h3 class="card-title">
+                            {{ step.name }}
+                        </h3>
+
+                        <p class="card-description">
+                            {{ step.description }}
+                        </p>
+
+                    </div>
+
+                </article>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     WEBSITE PRICING
+     ======================================== -->
+
+<section class="section website-pricing" id="pricing">
+
+    <div class="container">
+
+        <div class="website-pricing-panel">
+
+            <div class="website-pricing-content">
+
+                <span class="eyebrow">
+                    Individually quoted
+                </span>
+
+                <h2>Pricing that reflects your project.</h2>
+
+                <p>
+                    Website projects are priced individually.
+                    A small personal website with only a few
+                    pages requires much less work than a larger
+                    business website with custom functionality,
+                    integrations, and interactive features.
+                </p>
+
+                <p>
+                    Because of this, pricing is determined
+                    after discussing your requirements.
+                    You'll receive a project quote before
+                    development begins.
+                </p>
+
+            </div>
+
+
+            <div class="website-pricing-factors">
+
+                <h3>What determines the price?</h3>
+
+                <ul>
+
+                    <li>Number of pages</li>
+                    <li>Design complexity</li>
+                    <li>Custom functionality</li>
+                    <li>Third-party integrations</li>
+                    <li>Included revisions</li>
+                    <li>Expected development time</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     HOSTING AND OWNERSHIP
+     ======================================== -->
+
+<section class="section website-ownership" id="hosting">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Hosting, domains &amp; ownership
+            </span>
+
+            <h2>Your website. Your ownership.</h2>
+
+            <p>
+                I want you to understand what you're receiving
+                and what remains your responsibility after
+                the project is completed.
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-2">
+
+
+            <!-- Client Deliverables -->
+
+            <article class="card website-ownership-card">
+
+                <div class="card-body">
+
+                    <div class="card-icon">
+
+                        {{ websiteIcon("folder") }}
+
+                    </div>
+
+                    <h3 class="card-title">
+                        What you receive
+                    </h3>
+
+                    <ul class="website-ownership-list">
+
+                        <li>
+                            Completed website files
+                        </li>
+
+                        <li>
+                            Included documentation and
+                            setup information
+                        </li>
+
+                        <li>
+                            Ownership of your finished website
+                            after completion and payment
+                        </li>
+
+                        <li>
+                            The freedom to modify your website
+                            or work with another developer
+                            in the future
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </article>
+
+
+            <!-- Client Responsibilities -->
+
+            <article class="card website-ownership-card">
+
+                <div class="card-body">
+
+                    <div class="card-icon">
+
+                        {{ websiteIcon("server") }}
+
+                    </div>
+
+                    <h3 class="card-title">
+                        What you manage
+                    </h3>
+
+                    <ul class="website-ownership-list">
+
+                        <li>
+                            Domain registration and renewal
+                        </li>
+
+                        <li>
+                            Website hosting subscriptions
+                        </li>
+
+                        <li>
+                            Paid third-party services
+                        </li>
+
+                        <li>
+                            Other ongoing external expenses
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+
+        <div class="website-hosting-note">
+
+            <div class="card-icon">
+
+                {{ websiteIcon("globe") }}
+
+            </div>
+
+            <div>
+
+                <h3>Need help getting online?</h3>
+
+                <p>
+                    If needed, I can help explain how to
+                    publish your website, connect your
+                    domain, and set up hosting.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     CUSTOM DEVELOPMENT
+     ======================================== -->
+
+<section class="section-compact" id="custom-projects">
+
+    <div class="container">
+
+        <div class="website-custom-panel">
+
+            <div class="website-custom-content">
+
+                <span class="eyebrow">
+                    Beyond the browser
+                </span>
+
+                <h2>Need more than a website?</h2>
+
+                <p>
+                    If your idea involves a desktop application,
+                    stream automation, a custom utility, or a
+                    workflow that goes beyond a normal website,
+                    it may fit better under Custom Projects.
+                </p>
+
+            </div>
+
+            <a
+                href="/custom-projects.html"
+                class="btn btn-secondary"
+            >
+                Explore custom projects
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     FREQUENTLY ASKED QUESTIONS
+     ======================================== -->
+
+<section class="section website-faq" id="faq">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Before getting started
+            </span>
+
+            <h2>Frequently asked questions.</h2>
+
+            <p>
+                A few things you might want to know
+                before commissioning a website.
+            </p>
+
+        </div>
+
+
+        <div class="faq-list">
+
+            {% for faq in websiteFaq %}
+
+                <details class="faq-item">
+
+                    <summary>
+                        {{ faq.question }}
+                    </summary>
+
+                    <div class="faq-answer">
+
+                        <p>{{ faq.answer }}</p>
+
+                    </div>
+
+                </details>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     WEBSITE INQUIRIES
+     ======================================== -->
+
+<section class="section-compact website-contact" id="contact">
+
+    <div class="container">
+
+        <div class="website-contact-panel">
+
+            <div class="website-contact-content">
+
+                <span class="eyebrow">
+                    Let's create something
+                </span>
+
+                <h2>Have a website in mind? &#9825;</h2>
+
+                <p>
+                    Send me a description of what your website
+                    is for, the pages or features you think
+                    you'll need, and any websites or styles
+                    you like.
+                </p>
+
+                <p>
+                    You don't need to have every detail
+                    figured out before contacting me.
+                </p>
+
+            </div>
+
+
+            <div class="website-contact-actions">
+
+                <img
+                    src="/assets/img/logos/email.webp"
+                    alt=""
+                    class="website-contact-icon"
+                    width="56"
+                    height="56"
+                    loading="lazy"
+                    decoding="async"
+                >
+
+                <h3>Discuss a website</h3>
+
+                <a
+                    href="mailto:RaeRaeeeTTV@gmail.com"
+                    class="website-contact-address"
+                >
+                    RaeRaeeeTTV@gmail.com
+                </a>
+
+                <a
+                    href="mailto:RaeRaeeeTTV@gmail.com?subject=Website%20Development%20Inquiry"
+                    class="btn btn-primary btn-block"
+                >
+                    Send an inquiry
+                </a>
+
+                <a
+                    href="/socials.html"
+                    class="btn btn-secondary btn-block"
+                >
+                    Other contact information
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+{% endblock %}

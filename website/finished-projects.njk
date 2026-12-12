@@ -1,0 +1,432 @@
+---
+title: Finished Projects
+permalink: /finished-projects.html
+eyebrow: Built with purpose
+heading: Finished projects.
+description: Explore completed applications, streaming tools, and other projects available in their standard form.
+---
+
+{% extends "base.njk" %}
+
+
+{% block styles %}
+
+    <link rel="stylesheet" href="/assets/css/pages/finished-projects.css">
+
+{% endblock %}
+
+
+{% block content %}
+
+
+{% include "page-header.njk" %}
+
+
+<!-- ========================================
+     PROJECT CATALOG
+     ======================================== -->
+
+<section class="section project-catalog">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Ready to use
+            </span>
+
+            <h2>Available projects.</h2>
+
+            <p>
+                Applications and tools I've developed
+                that are available in their finished form.
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-3">
+
+            {% for project in projects %}
+
+                <article class="card project-card">
+
+                    <a
+                        href="/projects/{{ project.id }}/"
+                        class="project-preview"
+                        aria-label="View {{ project.name }} details"
+                    >
+
+                        <img
+                            src="/assets/img/portfolio/{{ project.thumbnail }}"
+                            alt=""
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                    </a>
+
+
+                    <div class="card-body">
+
+                        <div class="project-meta">
+
+                            <span class="eyebrow">
+                                {{ project.category }}
+                            </span>
+
+                            <span class="project-price">
+                                ${{ project.price }}
+                            </span>
+
+                        </div>
+
+
+                        <h3 class="card-title">
+                            {{ project.name }}
+                        </h3>
+
+
+                        <p class="card-description">
+                            {{ project.summary }}
+                        </p>
+
+
+                        <div class="project-tags">
+
+                            {% for tag in project.tags %}
+
+                                <span class="project-tag">
+                                    {{ tag }}
+                                </span>
+
+                            {% endfor %}
+
+                        </div>
+
+
+                        <div class="project-actions">
+
+                            <a
+                                href="/projects/{{ project.id }}/"
+                                class="btn btn-primary btn-block"
+                            >
+                                View project details
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            {% else %}
+
+                <p class="text-muted">
+                    No finished projects are currently listed.
+                    Check back soon!
+                </p>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     PURCHASING PROCESS
+     ======================================== -->
+
+<section class="section purchase-section" id="purchase-info">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Getting started
+            </span>
+
+            <h2>How purchasing works.</h2>
+
+            <p>
+                A simple process from choosing a project
+                to receiving your finished files.
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-4">
+
+            <article class="card purchase-card">
+
+                <div class="card-body">
+
+                    <span class="purchase-number">01</span>
+
+                    <h3 class="card-title">
+                        Choose a project
+                    </h3>
+
+                    <p class="card-description">
+                        Find a finished project that already
+                        fits what you need.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="card purchase-card">
+
+                <div class="card-body">
+
+                    <span class="purchase-number">02</span>
+
+                    <h3 class="card-title">
+                        Contact me
+                    </h3>
+
+                    <p class="card-description">
+                        Let me know which project you're
+                        interested in and whether you want
+                        the standard version or any changes.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="card purchase-card">
+
+                <div class="card-body">
+
+                    <span class="purchase-number">03</span>
+
+                    <h3 class="card-title">
+                        Arrange payment
+                    </h3>
+
+                    <p class="card-description">
+                        Once payment is arranged, I'll provide
+                        the finished project files and any
+                        included setup information.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="card purchase-card">
+
+                <div class="card-body">
+
+                    <span class="purchase-number">04</span>
+
+                    <h3 class="card-title">
+                        Get set up
+                    </h3>
+
+                    <p class="card-description">
+                        Any included setup instructions will
+                        accompany your files. I'm also happy
+                        to answer reasonable setup questions.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     FREQUENTLY ASKED QUESTIONS
+     ======================================== -->
+
+<section class="section project-faq" id="faq">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                A little more information
+            </span>
+
+            <h2>Frequently asked questions.</h2>
+
+        </div>
+
+
+        <div class="project-faq-list">
+
+            <details class="project-faq-item">
+
+                <summary>
+                    Are these custom-made for me?
+                </summary>
+
+                <div class="project-faq-answer">
+
+                    <p>
+                        No. The listed price is for the
+                        standard finished version of the project.
+                        Customization can be discussed separately.
+                    </p>
+
+                </div>
+
+            </details>
+
+
+            <details class="project-faq-item">
+
+                <summary>
+                    Can I see what the project looks like first?
+                </summary>
+
+                <div class="project-faq-answer">
+
+                    <p>
+                        Yes. Individual project pages can
+                        include screenshots and preview images
+                        showing the standard version.
+                    </p>
+
+                </div>
+
+            </details>
+
+
+            <details class="project-faq-item">
+
+                <summary>
+                    Can you add features before I buy it?
+                </summary>
+
+                <div class="project-faq-answer">
+
+                    <p>
+                        Possibly. Small changes may be simple
+                        to add, while larger changes may require
+                        a separate custom-project quote.
+                    </p>
+
+                </div>
+
+            </details>
+
+
+            <details class="project-faq-item">
+
+                <summary>
+                    Do I receive the project files?
+                </summary>
+
+                <div class="project-faq-answer">
+
+                    <p>
+                        Yes. Once payment is complete, you'll
+                        receive the finished files associated
+                        with the project.
+                    </p>
+
+                </div>
+
+            </details>
+
+
+            <details class="project-faq-item">
+
+                <summary>
+                    Will you continue updating it?
+                </summary>
+
+                <div class="project-faq-answer">
+
+                    <p>
+                        Not necessarily. Finished projects are
+                        sold based on the version shown and
+                        described at the time of purchase.
+                        Future updates are not guaranteed unless
+                        otherwise stated in the project listing.
+                    </p>
+
+                </div>
+
+            </details>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     CUSTOMIZATION
+     ======================================== -->
+
+<section class="section-compact">
+
+    <div class="container">
+
+        <div class="project-customization-panel">
+
+            <div class="project-customization-content">
+
+                <span class="eyebrow">
+                    Make it your own
+                </span>
+
+                <h2>Want something changed? &#9825;</h2>
+
+                <p>
+                    Branding, appearance, additional features,
+                    integrations, and workflow changes can be
+                    discussed separately. Larger changes may
+                    require a custom-project quote.
+                </p>
+
+            </div>
+
+
+            <div class="button-group">
+
+                <a
+                    href="/custom-projects.html"
+                    class="btn btn-primary"
+                >
+                    Explore custom projects
+                </a>
+
+                <a
+                    href="mailto:RaeRaeeeTTV@gmail.com"
+                    class="btn btn-secondary"
+                >
+                    Contact me
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+{% endblock %}

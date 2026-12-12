@@ -1,0 +1,82 @@
+[
+    {
+        "id": "thefinals",
+        "name": "THE FINALS",
+        "developer": "Embark Studios",
+        "genre": "Movement Shooter",
+        "username": "RaeRaeeeTTV",
+        "icon": "finals.webp",
+        "website": "https://www.reachthefinals.com/",
+        "websiteLabel": "Official website"
+    },
+    {
+        "id": "minecraft",
+        "name": "Minecraft",
+        "developer": "Mojang",
+        "genre": "Open World Sandbox",
+        "username": "RaeRaeeeTTV",
+        "icon": "minecraft.webp",
+        "website": "https://www.minecraft.net/",
+        "websiteLabel": "Official website"
+    },
+    {
+        "id": "dota2",
+        "name": "Dota 2",
+        "developer": "Valve",
+        "genre": "MOBA",
+        "username": "RaeRaeee",
+        "icon": "dota2.webp",
+        "website": "https://www.dota2.com/home",
+        "websiteLabel": "Official website"
+    },
+    {
+        "id": "fortnite",
+        "name": "Fortnite",
+        "developer": "Epic Games",
+        "genre": "Battle Royale",
+        "username": "Rae_Raeee_TTV",
+        "icon": "fortnite.webp",
+        "website": "https://www.fortnite.com/",
+        "websiteLabel": "Official website"
+    },
+    {
+        "id": "macabre",
+        "name": "Macabre",
+        "developer": "Weforge Studio",
+        "genre": "Stealth Extraction Horror",
+        "username": "RaeRaeee",
+        "icon": "macabre.webp",
+        "website": "https://store.steampowered.com/app/1794830/Macabre/",
+        "websiteLabel": "Steam page"
+    },
+    {
+        "id": "counterstrike",
+        "name": "Counter-Strike 2",
+        "developer": "Valve",
+        "genre": "First Person Shooter",
+        "username": "RaeRaeee",
+        "icon": "counterstrike.webp",
+        "website": "https://www.counter-strike.net/home",
+        "websiteLabel": "Official website"
+    },
+    {
+        "id": "clashofclans",
+        "name": "Clash of Clans",
+        "developer": "Supercell",
+        "genre": "Strategy",
+        "username": "RaeRaeeeTTV",
+        "icon": "clashofclans.webp",
+        "website": "https://supercell.com/en/games/clashofclans/",
+        "websiteLabel": "Official website"
+    },
+    {
+        "id": "risk",
+        "name": "RISK",
+        "developer": "SMG Studio",
+        "genre": "Strategy",
+        "username": "RaeRaeee",
+        "icon": "risk.webp",
+        "website": "https://store.steampowered.com/app/1128810/RISK_Global_Domination/",
+        "websiteLabel": "Steam page"
+    }
+]

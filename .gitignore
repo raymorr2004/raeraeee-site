@@ -1,0 +1,25 @@
+# Node.js dependencies
+node_modules/
+
+# Generated website
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Cloudflare local development
+.wrangler/
+.dev.vars
+.dev.vars.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Archived and unfinished features
+/_archive/

@@ -1,0 +1,588 @@
+/* ========================================
+   THE TREEHOUSE
+   Services Overview Styles
+   ======================================== */
+
+
+/* ========================================
+   SERVICE DIRECTORY
+   ======================================== */
+
+.service-directory-card {
+    min-width: 0;
+
+    transition:
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.service-directory-card:hover,
+.service-directory-card:focus-within {
+    border-color: var(--color-primary);
+    box-shadow: var(--shadow-md);
+}
+
+.service-directory-card .card-body {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+    gap: var(--space-4);
+
+    padding: var(--space-5);
+}
+
+.service-directory-card .card-icon svg {
+    width: 26px;
+    height: 26px;
+}
+
+.service-directory-card .card-title {
+    font-size: var(--font-xl);
+}
+
+.service-directory-actions {
+    margin-top: auto;
+    padding-top: var(--space-3);
+}
+
+
+/* ========================================
+   SECTION SEPARATORS
+   ======================================== */
+
+.service-packages,
+.service-recent-work,
+.service-faq {
+    border-top: 1px solid var(--color-border-subtle);
+}
+
+
+/* ========================================
+   PACKAGE NAVIGATION
+   ======================================== */
+
+.package-navigation {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: var(--space-2);
+
+    margin-bottom: var(--space-6);
+    padding: var(--space-3);
+
+    background: var(--color-surface);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+}
+
+.package-navigation .btn {
+    flex: 1 1 100%;
+
+    text-align: center;
+}
+
+
+/* ========================================
+   PACKAGE GROUPS
+   ======================================== */
+
+.service-package-group {
+    scroll-margin-top:
+        calc(var(--header-height) + var(--space-5));
+}
+
+.service-package-group + .service-package-group {
+    margin-top: var(--space-7);
+    padding-top: var(--space-6);
+
+    border-top: 1px solid var(--color-border-subtle);
+}
+
+.service-package-heading {
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--space-3);
+
+    margin-bottom: var(--space-5);
+}
+
+.service-package-heading h3 {
+    margin-bottom: var(--space-2);
+
+    font-size: var(--font-xl);
+}
+
+.service-package-heading p {
+    margin-bottom: 0;
+
+    color: var(--color-text-muted);
+}
+
+.service-package-heading a {
+    display: inline-flex;
+    align-items: center;
+
+    min-height: 44px;
+
+    font-size: var(--font-sm);
+    font-weight: var(--weight-medium);
+
+    white-space: nowrap;
+}
+
+
+/* ========================================
+   PACKAGE CARDS
+   ======================================== */
+
+.service-package-card {
+    min-width: 0;
+
+    transition:
+        border-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.service-package-card:hover,
+.service-package-card:focus-within {
+    border-color: var(--color-primary);
+    box-shadow: var(--shadow-md);
+}
+
+.service-package-card .card-body {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+    gap: var(--space-3);
+
+    padding: var(--space-5);
+}
+
+
+/* ========================================
+   PACKAGE PRICING
+   ======================================== */
+
+.package-price {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+
+    gap: var(--space-2);
+
+    color: var(--color-primary);
+
+    font-size: var(--font-3xl);
+    font-weight: var(--weight-semibold);
+
+    line-height: 1.3;
+}
+
+.package-price-custom {
+    font-size: var(--font-2xl);
+}
+
+.package-currency {
+    color: var(--color-text-muted);
+
+    font-size: var(--font-xs);
+    font-weight: var(--weight-normal);
+}
+
+.package-price-note {
+    margin: 0;
+
+    color: var(--color-text-muted);
+
+    font-size: var(--font-sm);
+}
+
+
+/* ========================================
+   PACKAGE FEATURES
+   ======================================== */
+
+.package-feature-list {
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--space-3);
+
+    margin: var(--space-2) 0 0;
+    padding: var(--space-4) 0 0;
+
+    border-top: 1px solid var(--color-border-subtle);
+
+    list-style: none;
+}
+
+.package-feature-list li {
+    display: flex;
+    align-items: flex-start;
+
+    gap: var(--space-2);
+
+    color: var(--color-text-muted);
+
+    font-size: var(--font-sm);
+    line-height: 1.7;
+}
+
+.package-feature-list svg {
+    width: 18px;
+    height: 18px;
+
+    margin-top: 3px;
+
+    color: var(--color-primary);
+
+    flex-shrink: 0;
+}
+
+.package-feature-list span {
+    min-width: 0;
+
+    overflow-wrap: anywhere;
+}
+
+.package-actions {
+    margin-top: auto;
+    padding-top: var(--space-4);
+}
+
+.service-package-disclaimer {
+    margin: var(--space-6) 0 0;
+    padding: var(--space-4);
+
+    background: var(--color-surface);
+
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-md);
+
+    color: var(--color-text-muted);
+
+    font-size: var(--font-sm);
+}
+
+
+/* ========================================
+   RECENT WORK
+   ======================================== */
+
+.service-work-card {
+    min-width: 0;
+}
+
+.service-work-card .card-body {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+    gap: var(--space-4);
+
+    padding: var(--space-5);
+}
+
+.service-work-heading {
+    display: flex;
+    align-items: center;
+
+    gap: var(--space-3);
+}
+
+.service-work-heading img {
+    width: 48px;
+    height: 48px;
+
+    object-fit: contain;
+
+    flex-shrink: 0;
+}
+
+.service-work-heading .card-title {
+    margin: 0;
+}
+
+.service-work-heading .eyebrow {
+    display: block;
+
+    margin-bottom: var(--space-1);
+}
+
+
+/* ========================================
+   WORK SCREENSHOTS
+   ======================================== */
+
+.service-work-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: var(--space-3);
+}
+
+.service-work-screenshot {
+    min-width: 0;
+
+    margin: 0;
+
+    background: var(--color-background);
+
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-md);
+
+    overflow: hidden;
+}
+
+.service-work-screenshot:first-child {
+    grid-column: 1 / -1;
+}
+
+.service-work-screenshot a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    aspect-ratio: 16 / 10;
+
+    padding: var(--space-2);
+}
+
+.service-work-screenshot img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+.service-work-screenshot figcaption {
+    padding: var(--space-2);
+
+    border-top: 1px solid var(--color-border-subtle);
+
+    color: var(--color-text-muted);
+
+    font-size: var(--font-xs);
+    text-align: center;
+}
+
+
+/* ========================================
+   TREEHOUSE PORTFOLIO PREVIEW
+   ======================================== */
+
+.treehouse-project-preview {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: var(--space-2);
+    padding: var(--space-6);
+
+    min-height: 200px;
+
+    background: radial-gradient(
+        ellipse at center,
+        var(--color-surface-accent),
+        var(--color-background) 80%
+    );
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+
+    text-align: center;
+}
+
+.treehouse-preview-heart {
+    color: var(--color-primary);
+
+    font-size: var(--font-4xl);
+
+    line-height: 1;
+}
+
+.treehouse-project-preview h3 {
+    margin: 0;
+
+    color: var(--color-primary);
+
+    font-size: var(--font-2xl);
+}
+
+.treehouse-project-preview p {
+    margin: 0;
+
+    color: var(--color-text-muted);
+
+    font-size: var(--font-sm);
+}
+
+.treehouse-project-features {
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--space-2);
+
+    margin: 0;
+    padding-left: var(--space-5);
+
+    color: var(--color-text-muted);
+
+    font-size: var(--font-sm);
+}
+
+.treehouse-project-features li::marker {
+    color: var(--color-primary);
+}
+
+.service-work-card .btn {
+    margin-top: auto;
+}
+
+
+/* ========================================
+   CONTACT PANEL
+   ======================================== */
+
+.service-contact-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: var(--space-5);
+    padding: var(--space-5);
+
+    background: linear-gradient(
+        135deg,
+        var(--color-surface),
+        var(--color-surface-accent)
+    );
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+.service-contact-content {
+    min-width: 0;
+}
+
+.service-contact-content h2 {
+    margin-bottom: var(--space-4);
+}
+
+.service-contact-content p {
+    color: var(--color-text-muted);
+}
+
+.service-contact-content p:last-child {
+    margin-bottom: 0;
+}
+
+.service-contact-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: var(--space-3);
+    padding: var(--space-5);
+
+    min-width: 0;
+
+    background: var(--color-surface);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+
+    text-align: center;
+}
+
+.service-contact-actions img {
+    width: 56px;
+    height: 56px;
+
+    object-fit: contain;
+}
+
+.service-contact-actions h3 {
+    margin: 0;
+
+    font-size: var(--font-lg);
+}
+
+.service-contact-address {
+    color: var(--color-primary);
+
+    font-size: var(--font-sm);
+    font-weight: var(--weight-medium);
+
+    overflow-wrap: anywhere;
+}
+
+.service-contact-actions .btn {
+    width: 100%;
+}
+
+
+/* ========================================
+   RESPONSIVE STYLES
+   ======================================== */
+
+@media (min-width: 641px) {
+
+    .service-directory-card .card-body,
+    .service-work-card .card-body {
+        padding: var(--space-6);
+    }
+
+    .package-navigation .btn {
+        flex: 1 1 auto;
+    }
+
+    .service-package-heading {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+
+        gap: var(--space-5);
+    }
+
+    .service-contact-panel {
+        padding: var(--space-6);
+    }
+
+}
+
+
+@media (min-width: 1025px) {
+
+    .service-package-group + .service-package-group {
+        margin-top: var(--space-8);
+        padding-top: var(--space-7);
+    }
+
+    .service-package-card .card-body {
+        padding: var(--space-6);
+    }
+
+    .service-contact-panel {
+        grid-template-columns:
+            minmax(0, 1.5fr)
+            minmax(0, 1fr);
+
+        align-items: center;
+
+        gap: var(--space-7);
+        padding: var(--space-7);
+    }
+
+    .service-contact-actions {
+        padding: var(--space-6);
+    }
+
+}

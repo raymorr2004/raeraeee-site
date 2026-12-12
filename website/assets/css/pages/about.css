@@ -1,0 +1,237 @@
+/* ========================================
+   THE TREEHOUSE
+   About Page Styles
+   ======================================== */
+
+
+/* ========================================
+   PROFILE SECTION
+   ======================================== */
+
+.about-profile {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-5);
+
+    padding: var(--space-5);
+
+    background-color: var(--color-surface);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+.about-profile-image {
+    width: 100%;
+    max-width: 320px;
+
+    margin-inline: auto;
+}
+
+.about-profile-image img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+
+    object-fit: cover;
+    object-position: center;
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+.about-profile-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    min-width: 0;
+}
+
+.about-profile-content h2 {
+    margin-bottom: var(--space-4);
+
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+}
+
+.about-profile-content p {
+    margin-bottom: var(--space-4);
+
+    color: var(--color-text-muted);
+}
+
+
+/* ========================================
+   PROFILE TAGS
+   ======================================== */
+
+.about-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+
+    margin-top: var(--space-2);
+}
+
+.about-tag {
+    display: inline-flex;
+    align-items: center;
+
+    padding: var(--space-1) var(--space-3);
+
+    background-color: var(--color-surface-accent);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-full);
+
+    color: var(--color-primary);
+    font-size: var(--font-sm);
+    font-weight: var(--weight-medium);
+}
+
+
+/* ========================================
+   PERSONAL INTEREST CARDS
+   ======================================== */
+
+.about-interests {
+    border-top: 1px solid var(--color-border-subtle);
+}
+
+.about-interest-card .card-image {
+    display: block;
+
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-bottom: 1px solid var(--color-border);
+}
+
+.about-interest-card .card-body {
+    gap: var(--space-3);
+}
+
+.about-interest-card .card-description {
+    font-size: var(--font-base);
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   HARDWARE SPECIFICATIONS
+   ======================================== */
+
+.about-setup {
+    border-top: 1px solid var(--color-border-subtle);
+
+    scroll-margin-top: calc(
+        var(--header-height) + var(--space-4)
+    );
+}
+
+.spec-list {
+    display: flex;
+    flex-direction: column;
+
+    margin: 0;
+}
+
+.spec-row {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+
+    padding-block: var(--space-3);
+
+    border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.spec-row:last-child {
+    border-bottom: none;
+}
+
+.spec-row dt {
+    color: var(--color-text-muted);
+
+    font-size: var(--font-sm);
+    font-weight: var(--weight-medium);
+}
+
+.spec-row dd {
+    margin: 0;
+
+    color: var(--color-text);
+    font-size: var(--font-base);
+
+    overflow-wrap: anywhere;
+}
+
+
+/* ========================================
+   RESPONSIVE ABOUT PAGE
+   Mobile-First Enhancements
+   ======================================== */
+
+
+/* Tablets */
+
+@media (min-width: 641px) {
+
+    .about-profile {
+        grid-template-columns: minmax(0, 240px) minmax(0, 1fr);
+        align-items: center;
+
+        gap: var(--space-6);
+        padding: var(--space-6);
+    }
+
+    .about-profile-image {
+        max-width: none;
+    }
+
+}
+
+
+/* Laptops and desktops */
+
+@media (min-width: 1025px) {
+
+    .about-profile {
+        grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+
+        gap: var(--space-7);
+        padding: var(--space-7);
+    }
+
+    .spec-row {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+        align-items: start;
+
+        gap: var(--space-4);
+    }
+
+    .spec-row dd {
+        text-align: right;
+    }
+
+}
+
+
+/* Larger desktop displays */
+
+@media (min-width: 1201px) {
+
+    .about-profile {
+        grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
+
+        gap: var(--space-8);
+    }
+
+}

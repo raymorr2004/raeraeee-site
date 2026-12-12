@@ -1,0 +1,734 @@
+---
+title: Services
+permalink: /services.html
+eyebrow: Let's work together
+heading: Services.
+description: Explore my development services, coaching sessions, and completed projects. Find something that fits what you're looking for.
+
+serviceLinks:
+    - name: Custom Projects
+      icon: code
+      description: Custom applications, streaming utilities, OBS tools, and automation designed around your individual workflow.
+      url: /custom-projects.html
+      label: Explore custom projects
+
+    - name: Website Development
+      icon: globe
+      description: Responsive websites built around your content, branding, audience, and individual requirements.
+      url: /websites.html
+      label: Explore website development
+
+    - name: THE FINALS Coaching
+      icon: gamepad
+      description: Personalized coaching for individuals and teams looking to improve their gameplay, strategy, and decision-making.
+      url: /coaching.html
+      label: Explore coaching
+
+    - name: Finished Projects
+      icon: package
+      description: Completed applications and utilities available in their standard form without commissioning a new project.
+      url: /finished-projects.html
+      label: Browse finished projects
+
+serviceFaq:
+    - question: How do we start?
+      answer: I begin by learning more about your idea. We'll discuss your requirements, preferred style, branding, examples, and what you're trying to accomplish.
+
+    - question: What do you deliver?
+      answer: All services are completed remotely through email or Stoat. For development projects, you'll receive the finished project files and any included documentation or setup guides. Website hosting, domains, and ongoing external expenses remain your responsibility.
+
+    - question: How are changes handled?
+      answer: Pricing depends on the overall scope and complexity of your request. Additional revisions beyond those included in your package may increase the final cost.
+
+    - question: How is payment handled?
+      answer: Payment is typically handled through PayPal, although other methods can be discussed. Payment is due within one week of agreeing to begin the project.
+
+    - question: Who owns the finished project?
+      answer: Once the project has been completed and paid for, it belongs to you. You're free to modify it yourself or have another developer continue working on it in the future.
+
+    - question: Do you offer ongoing support?
+      answer: I'm happy to answer reasonable setup questions after delivery. Larger updates, redesigns, or additional features may require a separate quote.
+
+    - question: How long does a project usually take?
+      answer: Project timelines depend on complexity and my current workload. I'll provide an estimated completion date before work begins and keep you updated throughout development.
+
+overlayScreenshots:
+    - image: twitchoverlay.webp
+      alt: Twitch donation tracker overlay
+      caption: Overlay preview
+
+    - image: twitchoverlayinput.webp
+      alt: Twitch overlay input controls
+      caption: Input controls
+
+    - image: twitchoverlayobs.webp
+      alt: Twitch donation tracker displayed inside OBS
+      caption: OBS integration
+---
+
+{% extends "base.njk" %}
+
+
+{% block styles %}
+
+    <link rel="stylesheet" href="/assets/css/pages/services.css">
+
+{% endblock %}
+
+
+{% block content %}
+
+
+{% include "page-header.njk" %}
+
+
+<!-- ========================================
+     SERVICE ICONS
+     ======================================== -->
+
+{% macro serviceIcon(name) %}
+
+    <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+    >
+
+        {% if name == "code" %}
+
+            <path d="m8 6-6 6 6 6"></path>
+            <path d="m16 6 6 6-6 6"></path>
+            <path d="m14 4-4 16"></path>
+
+        {% elif name == "globe" %}
+
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M3 12h18"></path>
+            <ellipse cx="12" cy="12" rx="4" ry="9"></ellipse>
+
+        {% elif name == "gamepad" %}
+
+            <rect x="2" y="6" width="20" height="12" rx="5"></rect>
+            <path d="M6 12h4"></path>
+            <path d="M8 10v4"></path>
+            <path d="M16 11h.01"></path>
+            <path d="M18 13h.01"></path>
+
+        {% elif name == "package" %}
+
+            <path d="m12 3 9 5v8l-9 5-9-5V8Z"></path>
+            <path d="m3 8 9 5 9-5"></path>
+            <path d="M12 13v8"></path>
+            <path d="m7.5 5.5 9 5"></path>
+
+        {% endif %}
+
+    </svg>
+
+{% endmacro %}
+
+
+<!-- ========================================
+     SERVICE DIRECTORY
+     ======================================== -->
+
+<section class="section service-directory" id="offerings">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Find what fits
+            </span>
+
+            <h2>What I offer.</h2>
+
+            <p>
+                Whether you're looking for a custom application,
+                a website, or help improving your gameplay,
+                there's a place to get started.
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-2">
+
+            {% for service in serviceLinks %}
+
+                <article class="card service-directory-card">
+
+                    <div class="card-body">
+
+                        <div class="card-icon">
+
+                            {{ serviceIcon(service.icon) }}
+
+                        </div>
+
+                        <h3 class="card-title">
+                            {{ service.name }}
+                        </h3>
+
+                        <p class="card-description">
+                            {{ service.description }}
+                        </p>
+
+                        <div class="service-directory-actions">
+
+                            <a
+                                href="{{ service.url }}"
+                                class="btn btn-secondary btn-block"
+                            >
+                                {{ service.label }}
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     SERVICE PACKAGES
+     ======================================== -->
+
+<section class="section service-packages" id="packages">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Flexible starting points
+            </span>
+
+            <h2>Service packages.</h2>
+
+            <p>
+                These packages provide a general starting
+                point for pricing and functionality.
+                Development projects are quoted individually
+                based on their final requirements.
+            </p>
+
+        </div>
+
+
+        <!-- Package Navigation -->
+
+        <nav
+            class="package-navigation"
+            aria-label="Service packages"
+        >
+
+            {% for service in services %}
+
+                <a
+                    href="#packages-{{ service.id }}"
+                    class="btn btn-ghost"
+                >
+                    {{ service.name }}
+                </a>
+
+            {% endfor %}
+
+        </nav>
+
+
+        <!-- Package Groups -->
+
+        {% for service in services %}
+
+            <div
+                class="service-package-group"
+                id="packages-{{ service.id }}"
+            >
+
+                <div class="service-package-heading">
+
+                    <div>
+
+                        <h3>{{ service.name }}</h3>
+
+                        <p>{{ service.description }}</p>
+
+                    </div>
+
+                    <a href="{{ service.url }}">
+                        Learn more
+                    </a>
+
+                </div>
+
+
+                <div class="grid grid-3">
+
+                    {% for package in service.packages %}
+
+                        <article class="card service-package-card">
+
+                            <div class="card-body">
+
+                                <span class="eyebrow">
+                                    {{ package.name }}
+                                </span>
+
+
+                                {% if package.price !== null %}
+
+                                    <div class="package-price">
+
+                                        ${{ package.price }}
+
+                                        <span class="package-currency">
+                                            USD
+                                        </span>
+
+                                    </div>
+
+                                    <p class="package-price-note">
+
+                                        {% if package.duration %}
+
+                                            {{ package.duration }}
+
+                                            {% if package.duration == 1 %}
+                                                hour
+                                            {% else %}
+                                                hours
+                                            {% endif %}
+
+                                            per session
+
+                                        {% else %}
+
+                                            Starting price
+
+                                        {% endif %}
+
+                                    </p>
+
+                                {% else %}
+
+                                    <div class="package-price package-price-custom">
+
+                                        Custom quote
+
+                                    </div>
+
+                                    <p class="package-price-note">
+                                        Based on project scope
+                                    </p>
+
+                                {% endif %}
+
+
+                                <ul class="package-feature-list">
+
+                                    {% for feature in package.features %}
+
+                                        <li>
+
+                                            <svg
+                                                viewBox="0 0 24 24"
+                                                fill="none"
+                                                stroke="currentColor"
+                                                stroke-width="2"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                                aria-hidden="true"
+                                            >
+                                                <path d="m5 12 4 4L19 6"></path>
+                                            </svg>
+
+                                            <span>{{ feature }}</span>
+
+                                        </li>
+
+                                    {% endfor %}
+
+                                </ul>
+
+
+                                <div class="package-actions">
+
+                                    <a
+                                        href="mailto:RaeRaeeeTTV@gmail.com?subject={{ service.name | urlencode }}%20-%20{{ package.name | urlencode }}%20Inquiry"
+                                        class="btn btn-secondary btn-block"
+                                    >
+
+                                        {% if package.duration %}
+
+                                            Request a session
+
+                                        {% else %}
+
+                                            Request a quote
+
+                                        {% endif %}
+
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    {% endfor %}
+
+                </div>
+
+            </div>
+
+        {% endfor %}
+
+
+        <p class="service-package-disclaimer">
+
+            All prices are listed in USD. Development package
+            prices are starting points rather than guaranteed
+            final quotes. Hosting, domains, and paid external
+            services are not included unless otherwise agreed.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     RECENT WORK
+     ======================================== -->
+
+<section class="section service-recent-work" id="recent-work">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                A little of what I've built
+            </span>
+
+            <h2>Recent work.</h2>
+
+            <p>
+                A few examples of my development work.
+                Select a screenshot to view it at full size.
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-2">
+
+
+            <!-- Twitch Overlay -->
+
+            <article class="card service-work-card">
+
+                <div class="card-body">
+
+                    <div class="service-work-heading">
+
+                        <img
+                            src="/assets/img/logos/twitchlogo.webp"
+                            alt=""
+                            width="48"
+                            height="48"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <div>
+
+                            <span class="eyebrow">
+                                Streaming tool
+                            </span>
+
+                            <h3 class="card-title">
+                                Twitch Overlay
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+
+                    <p class="card-description">
+
+                        A donation tracker overlay with chroma
+                        key functionality, originally developed
+                        for TTV-Impieux.
+
+                    </p>
+
+
+                    <div class="service-work-gallery">
+
+                        {% for screenshot in overlayScreenshots %}
+
+                            <figure class="service-work-screenshot">
+
+                                <a
+                                    href="/assets/img/portfolio/{{ screenshot.image }}"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+
+                                    <img
+                                        src="/assets/img/portfolio/{{ screenshot.image }}"
+                                        alt="{{ screenshot.alt }}"
+                                        loading="lazy"
+                                        decoding="async"
+                                    >
+
+                                </a>
+
+                                <figcaption>
+                                    {{ screenshot.caption }}
+                                </figcaption>
+
+                            </figure>
+
+                        {% endfor %}
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- The Treehouse -->
+
+            <article class="card service-work-card">
+
+                <div class="card-body">
+
+                    <div class="service-work-heading">
+
+                        <img
+                            src="/assets/img/favicon.webp"
+                            alt=""
+                            width="48"
+                            height="48"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                        <div>
+
+                            <span class="eyebrow">
+                                Website development
+                            </span>
+
+                            <h3 class="card-title">
+                                The Treehouse
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+
+                    <p class="card-description">
+
+                        The website you're browsing right now!
+                        A personal website designed around
+                        gaming, streaming, development, and
+                        community interaction.
+
+                    </p>
+
+
+                    <div class="treehouse-project-preview">
+
+                        <span class="treehouse-preview-heart">
+                            &#9825;
+                        </span>
+
+                        <h3>The Treehouse</h3>
+
+                        <p>
+                            My little corner of the internet.
+                        </p>
+
+                    </div>
+
+
+                    <ul class="treehouse-project-features">
+
+                        <li>Mobile-first responsive design</li>
+                        <li>Custom visual branding</li>
+                        <li>Reusable Eleventy templates</li>
+                        <li>Interactive event calendar</li>
+                        <li>Data-driven project catalog</li>
+
+                    </ul>
+
+
+                    <a href="/" class="btn btn-secondary btn-block">
+
+                        Explore the Treehouse
+
+                    </a>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     FREQUENTLY ASKED QUESTIONS
+     ======================================== -->
+
+<section class="section service-faq" id="faq">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Before getting started
+            </span>
+
+            <h2>Frequently asked questions.</h2>
+
+            <p>
+                General information about my services,
+                pricing, development, and project delivery.
+            </p>
+
+        </div>
+
+
+        <div class="faq-list">
+
+            {% for faq in serviceFaq %}
+
+                <details class="faq-item">
+
+                    <summary>
+                        {{ faq.question }}
+                    </summary>
+
+                    <div class="faq-answer">
+
+                        <p>{{ faq.answer }}</p>
+
+                    </div>
+
+                </details>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     SERVICE INQUIRIES
+     ======================================== -->
+
+<section class="section-compact service-contact" id="contact">
+
+    <div class="container">
+
+        <div class="service-contact-panel">
+
+            <div class="service-contact-content">
+
+                <span class="eyebrow">
+                    Get in touch
+                </span>
+
+                <h2>Let's create something. &#9825;</h2>
+
+                <p>
+                    Have a project in mind or questions
+                    about one of my services? Send me a
+                    short description of what you're
+                    looking for and any examples you like.
+                </p>
+
+                <p>
+                    We can discuss the requirements and
+                    determine what makes the most sense
+                    for your individual needs.
+                </p>
+
+            </div>
+
+
+            <div class="service-contact-actions">
+
+                <img
+                    src="/assets/img/logos/email.webp"
+                    alt=""
+                    width="56"
+                    height="56"
+                    loading="lazy"
+                    decoding="async"
+                >
+
+                <h3>Discuss a service</h3>
+
+                <a
+                    href="mailto:RaeRaeeeTTV@gmail.com"
+                    class="service-contact-address"
+                >
+                    RaeRaeeeTTV@gmail.com
+                </a>
+
+                <a
+                    href="mailto:RaeRaeeeTTV@gmail.com?subject=Service%20Inquiry"
+                    class="btn btn-primary btn-block"
+                >
+                    Send an inquiry
+                </a>
+
+                <a
+                    href="/socials.html"
+                    class="btn btn-secondary btn-block"
+                >
+                    Other contact information
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+{% endblock %}

@@ -1,0 +1,366 @@
+
+---
+title: Home
+permalink: /index.html
+---
+
+{% extends "base.njk" %}
+
+
+{% block styles %}
+
+    <link rel="stylesheet" href="/assets/css/pages/home.css">
+
+{% endblock %}
+
+
+{% block content %}
+
+
+<!-- ========================================
+     HERO SECTION
+     ======================================== -->
+
+<section class="home-hero section">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <span class="eyebrow">
+                &#9825; My little corner of the internet
+            </span>
+
+            <h1>
+                Welcome to the
+                <span class="text-accent">Treehouse.</span>
+            </h1>
+
+            <p class="hero-description">
+                A cozy little space for gaming, development,
+                creativity, and everything in between.
+                Make yourself comfortable and stay a while. &#9825;
+            </p>
+
+            <div class="button-group">
+
+                <a href="#explore" class="btn btn-primary">
+                    Explore the Treehouse
+
+                    <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                    >
+                        <path d="M12 5v14"></path>
+                        <path d="m5 12 7 7 7-7"></path>
+                    </svg>
+
+                </a>
+
+                <a
+                    href="https://www.twitch.tv/rae_raeee_"
+                    class="btn btn-secondary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Find me on Twitch
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     INTERESTS SECTION
+     ======================================== -->
+
+<section class="section home-interests" id="explore">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                A little about me
+            </span>
+
+            <h2>Things I love.</h2>
+
+            <p>
+                A few of the things that make this space mine.
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-3">
+
+
+            <!-- Gaming Card -->
+
+            <article class="card home-interest-card">
+
+                <img
+                    src="/assets/img/homepage/gaming-800.webp"
+                    srcset="
+                        /assets/img/homepage/gaming-480.webp 480w,
+                        /assets/img/homepage/gaming-800.webp 800w,
+                        /assets/img/homepage/gaming-1200.webp 1200w
+                    "
+                    sizes="
+                        (min-width: 1440px) 448px,
+                        (min-width: 1025px) calc((100vw - 96px) / 3),
+                        (min-width: 641px) calc((100vw - 68px) / 2),
+                        calc(100vw - 32px)
+                    "
+                    alt=""
+                    class="card-image"
+                    width="800"
+                    height="450"
+                    loading="lazy"
+                    decoding="async"
+                >
+
+                <div class="card-body">
+
+                    <div class="card-icon">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                        >
+                            <rect
+                                x="2" y="6"
+                                width="20" height="12"
+                                rx="5"
+                            ></rect>
+
+                            <path d="M6 12h4"></path>
+                            <path d="M8 10v4"></path>
+                            <path d="M16 11h.01"></path>
+                            <path d="M18 13h.01"></path>
+                        </svg>
+
+                    </div>
+
+                    <h3 class="card-title">Gaming</h3>
+
+                    <p class="card-description">
+                        From competitive gaming to relaxing
+                        adventures, gaming has always been
+                        one of my favorite ways to spend time
+                        and connect with others.
+                    </p>
+
+                    <a href="/games.html" class="card-link">
+                        Explore my games &rarr;
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- Development Card -->
+
+            <article class="card home-interest-card">
+
+                <img
+                    src="/assets/img/homepage/development-800.webp"
+                    srcset="
+                        /assets/img/homepage/development-480.webp 480w,
+                        /assets/img/homepage/development-800.webp 800w,
+                        /assets/img/homepage/development-1200.webp 1200w
+                    "
+                    sizes="
+                        (min-width: 1440px) 448px,
+                        (min-width: 1025px) calc((100vw - 96px) / 3),
+                        (min-width: 641px) calc((100vw - 68px) / 2),
+                        calc(100vw - 32px)
+                    "
+                    alt=""
+                    class="card-image"
+                    width="800"
+                    height="450"
+                    loading="lazy"
+                    decoding="async"
+                >
+
+                <div class="card-body">
+
+                    <div class="card-icon">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                        >
+                            <path d="m8 6-6 6 6 6"></path>
+                            <path d="m16 6 6 6-6 6"></path>
+                            <path d="m14 4-4 16"></path>
+                        </svg>
+
+                    </div>
+
+                    <h3 class="card-title">Development</h3>
+
+                    <p class="card-description">
+                        I enjoy building applications, websites,
+                        and creative tools while constantly
+                        learning and finding new things
+                        to experiment with.
+                    </p>
+
+                    <a
+                        href="/finished-projects.html"
+                        class="card-link"
+                    >
+                        Explore my projects &rarr;
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- Personal Interests Card -->
+
+            <article class="card home-interest-card">
+
+                <img
+                    src="/assets/img/homepage/interests-800.webp"
+                    srcset="
+                        /assets/img/homepage/interests-480.webp 480w,
+                        /assets/img/homepage/interests-800.webp 800w,
+                        /assets/img/homepage/interests-1200.webp 1200w
+                    "
+                    sizes="
+                        (min-width: 1440px) 448px,
+                        (min-width: 1025px) calc((100vw - 96px) / 3),
+                        (min-width: 641px) calc((100vw - 68px) / 2),
+                        calc(100vw - 32px)
+                    "
+                    alt=""
+                    class="card-image"
+                    width="800"
+                    height="450"
+                    loading="lazy"
+                    decoding="async"
+                >
+
+                <div class="card-body">
+
+                    <div class="card-icon">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                        >
+                            <path d="M12 7v14"></path>
+
+                            <path d="M3 18V4
+                                     c4-1 7 0 9 3
+                                     c2-3 5-4 9-3
+                                     v14
+                                     c-4-1-7 0-9 3
+                                     c-2-3-5-4-9-3z">
+                            </path>
+                        </svg>
+
+                    </div>
+
+                    <h3 class="card-title">My interests</h3>
+
+                    <p class="card-description">
+                        Outside of gaming and development,
+                        I love fantasy and romance stories,
+                        anime, reading, and finding little
+                        things to get excited about.
+                    </p>
+
+                    <a href="/about.html" class="card-link">
+                        Get to know me &rarr;
+                    </a>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     COMMUNITY SECTION
+     ======================================== -->
+
+<section class="section-compact home-community">
+
+    <div class="container">
+
+        <div class="community-panel">
+
+            <div class="community-content">
+
+                <span class="eyebrow">
+                    The community
+                </span>
+
+                <h2>Come hang out. &#9825;</h2>
+
+                <p>
+                    Whether you're here for the games,
+                    the projects, or just to say hello,
+                    you're always welcome here.
+                </p>
+
+            </div>
+
+            <div class="button-group">
+
+                <a href="/socials.html" class="btn btn-primary">
+                    Find my socials
+                </a>
+
+                <a href="/calendar.html" class="btn btn-secondary">
+                    View my schedule
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+{% endblock %}

@@ -1,0 +1,756 @@
+---
+title: Custom Projects
+permalink: /custom-projects.html
+eyebrow: Built around you
+heading: Custom projects.
+description: Custom tools, utilities, and applications designed around your individual needs, workflows, and streaming setup.
+---
+
+{% extends "base.njk" %}
+
+
+{% block styles %}
+
+    <link rel="stylesheet" href="/assets/css/pages/custom-projects.css">
+
+{% endblock %}
+
+
+{% block content %}
+
+
+{% include "page-header.njk" %}
+
+
+<!-- ========================================
+     PROJECT TYPES
+     ======================================== -->
+
+<section class="section custom-project-types" id="project-types">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Development services
+            </span>
+
+            <h2>What I can build.</h2>
+
+            <p>
+                Have an idea that doesn't fit into a standard
+                service? I build custom applications designed
+                around what you're trying to accomplish.
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-2">
+
+
+            <!-- Desktop Utilities -->
+
+            <article class="card custom-type-card">
+
+                <div class="card-body">
+
+                    <div class="card-icon">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                        >
+                            <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                            <path d="M8 21h8"></path>
+                            <path d="M12 17v4"></path>
+                        </svg>
+
+                    </div>
+
+                    <h3 class="card-title">
+                        Desktop Utilities
+                    </h3>
+
+                    <p class="card-description">
+                        Lightweight desktop applications designed
+                        to simplify repetitive tasks or bring
+                        several parts of a workflow together.
+                    </p>
+
+                    <ul class="custom-example-list">
+
+                        <li>Application launchers</li>
+                        <li>Configuration tools</li>
+                        <li>Status monitors</li>
+                        <li>Automation utilities</li>
+
+                    </ul>
+
+                    <p class="custom-type-note">
+                        Applications can be packaged for Windows
+                        without requiring Python or development
+                        tools to be installed.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- Stream Automation -->
+
+            <article class="card custom-type-card">
+
+                <div class="card-body">
+
+                    <div class="card-icon">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                        >
+                            <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                            <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                            <path d="M10 6.5h7.5v7.5"></path>
+                            <path d="M6.5 10v7.5H14"></path>
+                        </svg>
+
+                    </div>
+
+                    <h3 class="card-title">
+                        Stream Automation
+                    </h3>
+
+                    <p class="card-description">
+                        Custom utilities designed around your
+                        individual streaming setup, helping
+                        different applications work together.
+                    </p>
+
+                    <ul class="custom-example-list">
+
+                        <li>Automated startup routines</li>
+                        <li>Application coordination</li>
+                        <li>Overlay and effect controls</li>
+                        <li>Multi-step streaming workflows</li>
+
+                    </ul>
+
+                    <p class="custom-type-note">
+                        Projects can be designed around OBS,
+                        Streamer.bot, browser sources, and
+                        other software already in your setup.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- OBS and Browser Tools -->
+
+            <article class="card custom-type-card">
+
+                <div class="card-body">
+
+                    <div class="card-icon">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                        >
+                            <path d="m12 2 10 5-10 5L2 7l10-5Z"></path>
+                            <path d="m2 12 10 5 10-5"></path>
+                            <path d="m2 17 10 5 10-5"></path>
+                        </svg>
+
+                    </div>
+
+                    <h3 class="card-title">
+                        OBS &amp; Browser Tools
+                    </h3>
+
+                    <p class="card-description">
+                        Custom browser-based elements designed
+                        for OBS, with functionality and visuals
+                        tailored to your stream.
+                    </p>
+
+                    <ul class="custom-example-list">
+
+                        <li>Custom overlays and browser sources</li>
+                        <li>Alerts and visual effects</li>
+                        <li>Interactive stream elements</li>
+                        <li>Custom control panels</li>
+
+                    </ul>
+
+                    <p class="custom-type-note">
+                        Projects can use manual controls,
+                        local data, APIs, or integrations,
+                        depending on the requirements.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- Workflow Tools -->
+
+            <article class="card custom-type-card">
+
+                <div class="card-body">
+
+                    <div class="card-icon">
+
+                        <svg
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                            aria-hidden="true"
+                        >
+                            <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                            <path d="m7 8 2 2 4-4"></path>
+                            <path d="M14 9h3"></path>
+                            <path d="m7 15 2 2 4-4"></path>
+                            <path d="M14 16h3"></path>
+                        </svg>
+
+                    </div>
+
+                    <h3 class="card-title">
+                        Workflow Tools
+                    </h3>
+
+                    <p class="card-description">
+                        Purpose-built tools that simplify
+                        repetitive processes and reduce the
+                        number of manual steps involved.
+                    </p>
+
+                    <ul class="custom-example-list">
+
+                        <li>Repetitive task automation</li>
+                        <li>Application coordination</li>
+                        <li>Information entry utilities</li>
+                        <li>Multi-step process simplification</li>
+
+                    </ul>
+
+                    <p class="custom-type-note">
+                        Show me how you currently handle a task,
+                        and we can discuss what can realistically
+                        be automated or simplified.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     DEVELOPMENT PROCESS
+     ======================================== -->
+
+<section class="section custom-process-section" id="process">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                How it works
+            </span>
+
+            <h2>From idea to application.</h2>
+
+            <p>
+                Every custom project begins with a conversation
+                about what you're trying to accomplish.
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-4">
+
+
+            <article class="card custom-process-card">
+
+                <div class="card-body">
+
+                    <span class="custom-step-number">
+                        01
+                    </span>
+
+                    <h3 class="card-title">
+                        Tell me the idea
+                    </h3>
+
+                    <p class="card-description">
+                        Explain what you'd like the project
+                        to accomplish and, if applicable,
+                        how you currently handle the task.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="card custom-process-card">
+
+                <div class="card-body">
+
+                    <span class="custom-step-number">
+                        02
+                    </span>
+
+                    <h3 class="card-title">
+                        We plan it
+                    </h3>
+
+                    <p class="card-description">
+                        We'll discuss features, appearance,
+                        platforms, workflows, and any software
+                        the project needs to interact with.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="card custom-process-card">
+
+                <div class="card-body">
+
+                    <span class="custom-step-number">
+                        03
+                    </span>
+
+                    <h3 class="card-title">
+                        I provide a quote
+                    </h3>
+
+                    <p class="card-description">
+                        Once the scope is clear, I'll provide
+                        an estimated price and development
+                        timeline before work begins.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="card custom-process-card">
+
+                <div class="card-body">
+
+                    <span class="custom-step-number">
+                        04
+                    </span>
+
+                    <h3 class="card-title">
+                        Build &amp; test
+                    </h3>
+
+                    <p class="card-description">
+                        I'll develop the project, test its core
+                        functionality, and work with you to make
+                        sure it fits your intended workflow.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     PROJECT PRICING
+     ======================================== -->
+
+<section class="section custom-pricing-section" id="pricing">
+
+    <div class="container">
+
+        <div class="custom-pricing-panel">
+
+
+            <div class="custom-pricing-content">
+
+                <span class="eyebrow">
+                    Individually quoted
+                </span>
+
+                <h2>Every project is different.</h2>
+
+                <p>
+                    Custom projects don't use a fixed price.
+                    A small utility may require only a few
+                    hours of development, while a larger
+                    application involving multiple programs,
+                    integrations, or devices may require
+                    considerably more work.
+                </p>
+
+                <p>
+                    Because of this, each project is quoted
+                    individually based on its requirements.
+                    You'll receive an estimated price before
+                    development begins.
+                </p>
+
+            </div>
+
+
+            <div class="custom-pricing-factors">
+
+                <h3>What determines the price?</h3>
+
+                <ul>
+
+                    <li>Project scope and functionality</li>
+                    <li>Technical complexity</li>
+                    <li>Visual and functional customization</li>
+                    <li>Software and API integrations</li>
+                    <li>Development time</li>
+                    <li>Testing requirements</li>
+
+                </ul>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     EXISTING PROJECTS
+     ======================================== -->
+
+<section class="section-compact" id="existing-projects">
+
+    <div class="container">
+
+        <div class="custom-existing-panel">
+
+            <div class="custom-existing-content">
+
+                <span class="eyebrow">
+                    Another option
+                </span>
+
+                <h2>Looking for something already made?</h2>
+
+                <p>
+                    Not every project needs to be built from
+                    scratch. If one of my finished applications
+                    already does what you need, it will usually
+                    be simpler and less expensive than
+                    commissioning a completely custom version.
+                </p>
+
+            </div>
+
+            <a
+                href="/finished-projects.html"
+                class="btn btn-secondary"
+            >
+                Explore finished projects
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     FREQUENTLY ASKED QUESTIONS
+     ======================================== -->
+
+<section class="section custom-faq-section" id="faq">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Before getting started
+            </span>
+
+            <h2>Frequently asked questions.</h2>
+
+            <p>
+                A few things you might want to know
+                before commissioning a custom project.
+            </p>
+
+        </div>
+
+
+        <div class="faq-list">
+
+
+            <details class="faq-item">
+
+                <summary>
+                    Do I need to know exactly what I want?
+                </summary>
+
+                <div class="faq-answer">
+
+                    <p>
+                        No. A general idea is enough to start.
+                        I can ask questions and help turn the
+                        idea into a more specific project plan.
+                    </p>
+
+                </div>
+
+            </details>
+
+
+            <details class="faq-item">
+
+                <summary>
+                    Can you modify something you've already made?
+                </summary>
+
+                <div class="faq-answer">
+
+                    <p>
+                        Yes. If one of my existing projects
+                        is close to what you need, I may be
+                        able to use it as a starting point
+                        and quote the additional customization
+                        separately.
+                    </p>
+
+                </div>
+
+            </details>
+
+
+            <details class="faq-item">
+
+                <summary>
+                    Can you automate my entire streaming setup?
+                </summary>
+
+                <div class="faq-answer">
+
+                    <p>
+                        Potentially. It depends on the programs,
+                        devices, and services involved.
+                    </p>
+
+                    <p>
+                        For larger setups, the best starting
+                        point is usually for you to show me
+                        the complete workflow so I can determine
+                        which steps can realistically be automated.
+                    </p>
+
+                </div>
+
+            </details>
+
+
+            <details class="faq-item">
+
+                <summary>
+                    What if the project becomes larger than expected?
+                </summary>
+
+                <div class="faq-answer">
+
+                    <p>
+                        If the requested scope changes
+                        significantly during development,
+                        I'll discuss the change with you
+                        before doing additional work that
+                        would affect the price.
+                    </p>
+
+                </div>
+
+            </details>
+
+
+            <details class="faq-item">
+
+                <summary>
+                    Do you provide the finished files?
+                </summary>
+
+                <div class="faq-answer">
+
+                    <p>
+                        Yes. Once the project is completed
+                        and paid for, you'll receive the
+                        files associated with the final project
+                        along with any included setup instructions
+                        or documentation.
+                    </p>
+
+                </div>
+
+            </details>
+
+
+            <details class="faq-item">
+
+                <summary>
+                    Do you provide ongoing updates?
+                </summary>
+
+                <div class="faq-answer">
+
+                    <p>
+                        I'm happy to answer reasonable
+                        setup questions after delivery.
+                    </p>
+
+                    <p>
+                        Larger updates, new features,
+                        redesigns, or changes to the
+                        original project may require
+                        a separate quote.
+                    </p>
+
+                </div>
+
+            </details>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     PROJECT INQUIRIES
+     ======================================== -->
+
+<section class="section-compact custom-contact-section" id="contact">
+
+    <div class="container">
+
+        <div class="custom-contact-panel">
+
+
+            <div class="custom-contact-content">
+
+                <span class="eyebrow">
+                    Let's build something
+                </span>
+
+                <h2>Have something in mind? &#9825;</h2>
+
+                <p>
+                    Send me a short description of your idea,
+                    what you want it to accomplish, and any
+                    examples or references that might help
+                    explain it.
+                </p>
+
+                <p>
+                    For workflow or streaming automation
+                    projects, describing how you currently
+                    perform the task is especially helpful.
+                </p>
+
+            </div>
+
+
+            <div class="custom-contact-actions">
+
+                <img
+                    src="/assets/img/logos/email.webp"
+                    alt=""
+                    class="custom-contact-icon"
+                    width="56"
+                    height="56"
+                    loading="lazy"
+                    decoding="async"
+                >
+
+                <h3>Discuss a project</h3>
+
+                <a
+                    href="mailto:RaeRaeeeTTV@gmail.com"
+                    class="custom-contact-address"
+                >
+                    RaeRaeeeTTV@gmail.com
+                </a>
+
+                <a
+                    href="mailto:RaeRaeeeTTV@gmail.com?subject=Custom%20Project%20Inquiry"
+                    class="btn btn-primary btn-block"
+                >
+                    Send an inquiry
+                </a>
+
+                <a
+                    href="/socials.html"
+                    class="btn btn-secondary btn-block"
+                >
+                    Other contact information
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+{% endblock %}

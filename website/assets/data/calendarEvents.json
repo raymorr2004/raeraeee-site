@@ -1,13 +1,127 @@
 [
-  {
-    "text": "",
-    "time": "",
-    "recurrence": {
-      "freq": "",
-      "interval": 1,
-      "byDay": [],
-      "start": "",
-      "exclude": []
+    {
+        "_comment": "========================================",
+        "_title": "THE TREEHOUSE - Calendar Event Database",
+        "_separator": "========================================",
+
+        "_instructions": [
+            "Add new events as separate objects within this array.",
+            "Separate each object with a comma.",
+            "Each event should have a unique ID.",
+            "All dates must use YYYY-MM-DD format.",
+            "All scheduled times should be listed in Central Time.",
+            "Documentation objects are ignored by calendar.js."
+        ],
+
+        "_oneTimeEvent": {
+            "_comment": "An event that occurs on one specific date.",
+
+            "id": "unique-event-id",
+            "text": "Event Title",
+            "date": "2026-12-19",
+            "time": "7:00 PM CT",
+            "description": "Optional event description."
+        },
+
+        "_weeklyEvent": {
+            "_comment": "An event that repeats every week.",
+
+            "id": "unique-weekly-event-id",
+            "text": "Weekly Stream",
+            "time": "7:00 PM CT",
+            "description": "Optional event description.",
+
+            "recurrence": {
+                "freq": "WEEKLY",
+                "interval": 1,
+                "byDay": ["WE", "FR"],
+                "start": "2026-12-01",
+                "end": "2027-03-31",
+                "exclude": ["2026-12-25"]
+            }
+        },
+
+        "_biweeklyEvent": {
+            "_comment": "An event that repeats every other week.",
+
+            "id": "unique-biweekly-event-id",
+            "text": "Community Game Night",
+            "time": "8:00 PM CT",
+            "description": "Optional event description.",
+
+            "recurrence": {
+                "freq": "WEEKLY",
+                "interval": 2,
+                "byDay": ["SA"],
+                "start": "2026-12-19",
+                "end": "2027-06-30",
+                "exclude": []
+            }
+        },
+
+        "_indefiniteEvent": {
+            "_comment": "A recurring event with no scheduled end date.",
+
+            "id": "unique-indefinite-event-id",
+            "text": "Regular Stream",
+            "time": "6:00 PM CT",
+            "description": "Optional event description.",
+
+            "recurrence": {
+                "freq": "WEEKLY",
+                "interval": 1,
+                "byDay": ["MO", "WE", "FR"],
+                "start": "2026-12-14",
+                "exclude": []
+            }
+        },
+
+        "_propertyReference": {
+            "id": "Unique identifier for the event.",
+            "text": "Event title displayed on the calendar.",
+            "date": "Specific date for a one-time event.",
+            "time": "Optional human-readable time in Central Time.",
+            "description": "Optional additional event information.",
+            "recurrence": "Required for recurring events instead of date.",
+            "freq": "Currently only WEEKLY is supported.",
+            "interval": "Number of weeks between occurrences.",
+            "byDay": "Days of the week on which the event occurs.",
+            "start": "Earliest eligible occurrence date.",
+            "end": "Optional final eligible occurrence date.",
+            "exclude": "Optional array of dates to skip."
+        },
+
+        "_intervalReference": {
+            "1": "Every week",
+            "2": "Every other week",
+            "3": "Every three weeks",
+            "4": "Every four weeks"
+        },
+
+        "_weekdayReference": {
+            "SU": "Sunday",
+            "MO": "Monday",
+            "TU": "Tuesday",
+            "WE": "Wednesday",
+            "TH": "Thursday",
+            "FR": "Friday",
+            "SA": "Saturday"
+        },
+
+        "_importantNotes": [
+            "Do not include both date and recurrence in an event.",
+            "Omit end to allow a recurring event to continue indefinitely.",
+            "Use an empty exclude array if no dates need to be skipped.",
+            "Excluded dates must use YYYY-MM-DD format.",
+            "Multiple events may occur on the same date.",
+            "Recurring intervals are calculated using Sunday-based weeks.",
+            "Every four weeks is not the same as once per calendar month.",
+            "Monthly and yearly recurrence are not currently supported.",
+            "Events without a time display Time to be announced."
+        ],
+
+        "_end": "ADD ACTUAL CALENDAR EVENTS BELOW THIS OBJECT"
+
+        
     }
-  } 
 ]

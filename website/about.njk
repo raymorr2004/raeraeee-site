@@ -1,0 +1,457 @@
+---
+title: About
+permalink: /about.html
+eyebrow: Behind the Treehouse
+heading: A little about me.
+description: Get to know the person behind the streams, projects, and little corner of the internet.
+---
+
+{% extends "base.njk" %}
+
+
+{% block styles %}
+
+    <link rel="stylesheet" href="/assets/css/pages/about.css">
+
+{% endblock %}
+
+
+{% block content %}
+
+
+{% include "page-header.njk" %}
+
+
+<!-- ========================================
+     PERSONAL INTRODUCTION
+     ======================================== -->
+
+<section class="section about-introduction">
+
+    <div class="container">
+
+        <div class="about-profile">
+
+            <div class="about-profile-image">
+
+          <img
+              src="/assets/img/about/profile-400.webp"
+              srcset="
+                  /assets/img/about/profile-400.webp 400w,
+                  /assets/img/about/profile-800.webp 800w
+              "
+              sizes="
+                  (min-width: 1201px) 360px,
+                  (min-width: 1025px) 320px,
+                  (min-width: 641px) 240px,
+                  (max-width: 394px) calc(100vw - 82px),
+                  320px
+              "
+              alt="Rae"
+              width="400"
+              height="400"
+              decoding="async"
+          >
+
+            </div>
+
+            <div class="about-profile-content">
+
+                <span class="eyebrow">
+                    Who I am
+                </span>
+
+                <h2>
+                    Hi, I'm <span class="text-accent">Rae!</span> &#9825;
+                </h2>
+
+                <p>
+                    I'm a streamer, developer, and cybersecurity
+                    student from Arkansas with a love for computers,
+                    gaming, and creating things.
+                </p>
+
+                <p>
+                    I created The Treehouse as a little space
+                    where I could bring all of my interests together,
+                    share the things I work on, and connect with
+                    people who enjoy similar things.
+                </p>
+
+                <p>
+                    Whether you're a new friend or a longtime
+                    supporter, I'm glad you're here!
+                </p>
+
+                <div class="about-tags">
+
+                    <span class="about-tag">Gaming</span>
+                    <span class="about-tag">Cybersecurity</span>
+                    <span class="about-tag">Development</span>
+                    <span class="about-tag">Reading</span>
+                    <span class="about-tag">Content Creation</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     PERSONAL INTERESTS
+     ======================================== -->
+
+<section class="section about-interests">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Beyond the computer screen
+            </span>
+
+            <h2>Life outside the stream.</h2>
+
+            <p>
+                A few more things about me and what I enjoy.
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-2">
+
+
+            <!-- Hobbies -->
+
+            <article class="card about-interest-card">
+
+              <img
+                  src="/assets/img/about/hobbies-800.webp"
+                  srcset="
+                      /assets/img/about/hobbies-480.webp 480w,
+                      /assets/img/about/hobbies-800.webp 800w,
+                      /assets/img/about/hobbies-1440.webp 1440w
+                  "
+                  sizes="
+                      (min-width: 1440px) 683px,
+                      (min-width: 1025px) calc((100vw - 74px) / 2),
+                      (min-width: 641px) calc((100vw - 66px) / 2),
+                      calc(100vw - 34px)
+                  "
+                  alt="Spice and Wolf artwork"
+                  class="card-image"
+                  width="800"
+                  height="450"
+                  loading="lazy"
+                  decoding="async"
+              >
+
+                <div class="card-body">
+
+                    <span class="eyebrow">
+                        Things I enjoy
+                    </span>
+
+                    <h3 class="card-title">My hobbies</h3>
+
+                    <p class="card-description">
+                        I have a deep love for computers and
+                        programming. I enjoy building applications,
+                        experimenting with technology, and building
+                        or troubleshooting computers.
+                    </p>
+
+                    <p class="card-description">
+                        Outside of technology, I love reading
+                        fantasy and romance, watching anime,
+                        and spending time playing video games.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- Pets -->
+
+            <article class="card about-interest-card">
+
+              <img
+                  src="/assets/img/about/pets-800.webp"
+                  srcset="
+                      /assets/img/about/pets-480.webp 480w,
+                      /assets/img/about/pets-800.webp 800w,
+                      /assets/img/about/pets-1440.webp 1440w
+                  "
+                  sizes="
+                      (min-width: 1440px) 683px,
+                      (min-width: 1025px) calc((100vw - 74px) / 2),
+                      (min-width: 641px) calc((100vw - 66px) / 2),
+                      calc(100vw - 34px)
+                  "
+                  alt="My pet southern flying squirrel"
+                  class="card-image"
+                  width="800"
+                  height="450"
+                  loading="lazy"
+                  decoding="async"
+              >
+
+                <div class="card-body">
+
+                    <span class="eyebrow">
+                        My little companion
+                    </span>
+
+                    <h3 class="card-title">My pets</h3>
+
+                    <p class="card-description">
+                        This is my little southern flying squirrel.
+                        He's always hungry, yet somehow manages
+                        to be incredibly picky about what he eats.
+                    </p>
+
+                    <p class="card-description">
+                        I hope to have him around for a long time
+                        and continue making plenty of memories
+                        with him.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- Aspirations -->
+
+            <article class="card about-interest-card">
+
+              <img
+                  src="/assets/img/about/aspirations-800.webp"
+                  srcset="
+                      /assets/img/about/aspirations-480.webp 480w,
+                      /assets/img/about/aspirations-800.webp 800w,
+                      /assets/img/about/aspirations-1440.webp 1440w
+                  "
+                  sizes="
+                      (min-width: 1440px) 683px,
+                      (min-width: 1025px) calc((100vw - 74px) / 2),
+                      (min-width: 641px) calc((100vw - 66px) / 2),
+                      calc(100vw - 34px)
+                  "
+                  alt="Athens, Greece"
+                  class="card-image"
+                  width="800"
+                  height="450"
+                  loading="lazy"
+                  decoding="async"
+              >
+
+                <div class="card-body">
+
+                    <span class="eyebrow">
+                        Looking toward the future
+                    </span>
+
+                    <h3 class="card-title">My aspirations</h3>
+
+                    <p class="card-description">
+                        One of my biggest aspirations is to travel
+                        and experience more of the world.
+                        I would especially love to visit places
+                        with rich histories and beautiful architecture.
+                    </p>
+
+                    <p class="card-description">
+                        Two places I would love to visit are
+                        the Parthenon in Athens, Greece, and
+                        the Hagia Sophia in Istanbul, Türkiye.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- Setup -->
+
+            <article class="card about-interest-card">
+
+              <img
+                  src="/assets/img/about/setup-800.webp"
+                  srcset="
+                      /assets/img/about/setup-480.webp 480w,
+                      /assets/img/about/setup-800.webp 800w,
+                      /assets/img/about/setup-1440.webp 1440w
+                  "
+                  sizes="
+                      (min-width: 1440px) 683px,
+                      (min-width: 1025px) calc((100vw - 74px) / 2),
+                      (min-width: 641px) calc((100vw - 66px) / 2),
+                      calc(100vw - 34px)
+                  "
+                  alt="My computer and streaming setup"
+                  class="card-image"
+                  width="800"
+                  height="450"
+                  loading="lazy"
+                  decoding="async"
+              >
+
+                <div class="card-body">
+
+                    <span class="eyebrow">
+                        My creative space
+                    </span>
+
+                    <h3 class="card-title">My setup</h3>
+
+                    <p class="card-description">
+                        My computer is where I spend much of
+                        my time gaming, streaming, studying,
+                        and working on development projects.
+                    </p>
+
+                    <p class="card-description">
+                        Building and maintaining my own setup
+                        is something I genuinely enjoy, and
+                        I'm always finding little ways to improve it.
+                    </p>
+
+                    <a href="#setup" class="card-link">
+                        View my specifications &darr;
+                    </a>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     COMPUTER SPECIFICATIONS
+     ======================================== -->
+
+<section class="section about-setup" id="setup">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Hardware and equipment
+            </span>
+
+            <h2>Behind the screens.</h2>
+
+            <p>
+                The technology behind my gaming, streaming,
+                and development projects.
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-2">
+
+
+            <!-- Computer Hardware -->
+
+            <article class="card">
+
+                <div class="card-body">
+
+                    <h3 class="card-title">My computer</h3>
+
+                    <dl class="spec-list">
+
+                        <div class="spec-row">
+                            <dt>Processor</dt>
+                            <dd>AMD Ryzen 9 7900X</dd>
+                        </div>
+
+                        <div class="spec-row">
+                            <dt>Graphics Card</dt>
+                            <dd>NVIDIA GeForce RTX 4080</dd>
+                        </div>
+
+                        <div class="spec-row">
+                            <dt>Motherboard</dt>
+                            <dd>ASUS Prime X670-P</dd>
+                        </div>
+
+                        <div class="spec-row">
+                            <dt>Memory</dt>
+                            <dd>Corsair Vengeance 64 GB DDR5 5200</dd>
+                        </div>
+
+                        <div class="spec-row">
+                            <dt>Storage</dt>
+                            <dd>Crucial P310 M.2 NVMe</dd>
+                        </div>
+
+                        <div class="spec-row">
+                            <dt>Case</dt>
+                            <dd>Phanteks Enthoo Pro</dd>
+                        </div>
+
+                    </dl>
+
+                </div>
+
+            </article>
+
+
+            <!-- Displays and Equipment -->
+
+            <article class="card">
+
+                <div class="card-body">
+
+                    <h3 class="card-title">Displays and equipment</h3>
+
+                    <dl class="spec-list">
+
+                        <div class="spec-row">
+                            <dt>Primary Monitor</dt>
+                            <dd>Acer Nitro XF273U — 1440p, 240Hz</dd>
+                        </div>
+
+                        <div class="spec-row">
+                            <dt>Secondary Monitors</dt>
+                            <dd>Sceptre 24-inch Curved — 1080p, 165Hz</dd>
+                        </div>
+
+                        <div class="spec-row">
+                            <dt>Vertical Monitor</dt>
+                            <dd>ASUS VE228H — 1080p, 60Hz</dd>
+                        </div>
+
+                    </dl>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+{% endblock %}

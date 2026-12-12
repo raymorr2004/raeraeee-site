@@ -1,0 +1,197 @@
+
+<header class="site-header">
+
+    <div class="nav-container">
+
+        <!-- Website Branding -->
+
+        <a href="/" class="site-brand">
+            <span class="brand-icon" aria-hidden="true">♥</span>
+            <span>The Treehouse</span>
+        </a>
+
+
+        <!-- Mobile Navigation Toggle -->
+
+        <button
+            class="nav-toggle"
+            id="nav-toggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+        >
+            <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                aria-hidden="true"
+            >
+                <path d="M4 6h16"></path>
+                <path d="M4 12h16"></path>
+                <path d="M4 18h16"></path>
+            </svg>
+        </button>
+
+
+        <!-- Main Navigation -->
+
+        <nav
+            class="nav-menu"
+            id="nav-menu"
+            aria-label="Main navigation"
+        >
+
+            <!-- Home -->
+
+            <a
+                href="/"
+                class="nav-link"
+                {% if page.url == "/" or page.url == "/index.html" %}
+                    aria-current="page"
+                {% endif %}
+            >
+                Home
+            </a>
+
+
+            <!-- Community -->
+
+            <details class="nav-dropdown">
+
+                <summary>
+                    Community
+
+                    <svg
+                        class="dropdown-icon"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                    >
+                        <path d="m6 9 6 6 6-6"></path>
+                    </svg>
+                </summary>
+
+                <div class="nav-dropdown-menu">
+
+                    <a href="/games.html" class="nav-link">
+                        Games
+                    </a>
+
+                    <a href="/socials.html" class="nav-link">
+                        Socials
+                    </a>
+
+                    <a href="/calendar.html" class="nav-link">
+                        Calendar
+                    </a>
+
+                </div>
+
+            </details>
+
+
+            <!-- Projects -->
+
+            <details class="nav-dropdown">
+
+                <summary>
+                    Projects
+
+                    <svg
+                        class="dropdown-icon"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                    >
+                        <path d="m6 9 6 6 6-6"></path>
+                    </svg>
+                </summary>
+
+                <div class="nav-dropdown-menu">
+
+                    <a href="/finished-projects.html" class="nav-link">
+                        Finished Projects
+                    </a>
+
+                    <a href="/custom-projects.html" class="nav-link">
+                        Custom Projects
+                    </a>
+
+                    <a href="/websites.html" class="nav-link">
+                        Websites
+                    </a>
+
+                </div>
+
+            </details>
+
+
+            <!-- Services -->
+
+            <details class="nav-dropdown">
+
+                <summary>
+                    Services
+
+                    <svg
+                        class="dropdown-icon"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                    >
+                        <path d="m6 9 6 6 6-6"></path>
+                    </svg>
+                </summary>
+
+                <div class="nav-dropdown-menu">
+
+                    <a href="/services.html" class="nav-link">
+                        Services Overview
+                    </a>
+
+                    <a href="/coaching.html" class="nav-link">
+                        Coaching
+                    </a>
+
+                </div>
+
+            </details>
+
+
+            <!-- About -->
+
+            <a href="/about.html" class="nav-link">
+                About
+            </a>
+
+
+            <!-- Support -->
+
+            <a href="/support.html" class="nav-link">
+                Support
+            </a>
+
+
+            <!-- Account Navigation
+                 Reserved for future authentication. -->
+
+        </nav>
+
+    </div>
+
+</header>

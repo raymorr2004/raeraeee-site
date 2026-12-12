@@ -1,0 +1,277 @@
+---
+title: Calendar
+permalink: /calendar.html
+eyebrow: What's happening
+heading: The Treehouse calendar.
+description: Keep up with upcoming streams, community events, and other things happening around the Treehouse.
+---
+
+{% extends "base.njk" %}
+
+
+{% block styles %}
+
+    <link rel="stylesheet" href="/assets/css/pages/calendar.css">
+
+{% endblock %}
+
+
+{% block content %}
+
+
+{% include "page-header.njk" %}
+
+
+<!-- ========================================
+     MONTHLY CALENDAR
+     ======================================== -->
+
+<section class="section calendar-section">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Upcoming events
+            </span>
+
+            <h2>What's on the schedule?</h2>
+
+            <p>
+                Browse the calendar or select a date to see
+                what's happening that day. All scheduled times
+                are listed in Central Time.
+            </p>
+
+        </div>
+
+
+        <noscript>
+
+            <p class="calendar-message">
+                Please enable JavaScript to view the
+                interactive calendar.
+            </p>
+
+        </noscript>
+
+
+        <div class="calendar-layout" id="calendar-app" hidden>
+
+
+            <!-- Monthly Calendar -->
+
+            <section class="card calendar-panel">
+
+                <div class="card-body">
+
+                    <div class="calendar-controls">
+
+                        <button
+                            type="button"
+                            class="btn btn-secondary btn-icon"
+                            id="prev-month"
+                            aria-label="Previous month"
+                        >
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true"
+                            >
+                                <path d="m15 18-6-6 6-6"></path>
+                            </svg>
+                        </button>
+
+
+                        <h3
+                            id="month-year"
+                            class="calendar-month"
+                            aria-live="polite"
+                        ></h3>
+
+
+                        <button
+                            type="button"
+                            class="btn btn-secondary btn-icon"
+                            id="next-month"
+                            aria-label="Next month"
+                        >
+                            <svg
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true"
+                            >
+                                <path d="m9 18 6-6-6-6"></path>
+                            </svg>
+                        </button>
+
+                    </div>
+
+
+                    <div class="calendar-today-control">
+
+                        <button
+                            type="button"
+                            class="btn btn-ghost"
+                            id="today-button"
+                        >
+                            Today
+                        </button>
+
+                    </div>
+
+
+                    <div class="calendar-weekdays" aria-hidden="true">
+
+                        <span>Sun</span>
+                        <span>Mon</span>
+                        <span>Tue</span>
+                        <span>Wed</span>
+                        <span>Thu</span>
+                        <span>Fri</span>
+                        <span>Sat</span>
+
+                    </div>
+
+
+                    <div
+                        class="calendar-grid"
+                        id="calendar"
+                        role="group"
+                        aria-labelledby="month-year"
+                    ></div>
+
+
+                    <div class="calendar-legend">
+
+                        <span class="legend-dot"></span>
+
+                        <span>Scheduled event</span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Event Agenda -->
+
+            <section class="card agenda-panel">
+
+                <div class="card-body">
+
+                    <div class="agenda-header">
+
+                        <h3 id="agenda-title">
+                            This month's events
+                        </h3>
+
+                        <button
+                            type="button"
+                            class="btn btn-ghost"
+                            id="show-all-events"
+                            hidden
+                        >
+                            Show all
+                        </button>
+
+                    </div>
+
+
+                    <p
+                        id="calendar-status"
+                        class="calendar-status"
+                        role="status"
+                    ></p>
+
+
+                    <div
+                        class="agenda-list"
+                        id="agenda-list"
+                    ></div>
+
+                </div>
+
+            </section>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     SCHEDULE INFORMATION
+     ======================================== -->
+
+<section class="section-compact calendar-community">
+
+    <div class="container">
+
+        <div class="calendar-community-panel">
+
+            <div class="calendar-community-content">
+
+                <span class="eyebrow">
+                    Stay connected
+                </span>
+
+                <h2>Plans can change. &#9825;</h2>
+
+                <p>
+                    My schedule may change depending on
+                    availability, school, and other commitments.
+                    Follow me on Twitch or check my socials
+                    for the latest updates.
+                </p>
+
+            </div>
+
+
+            <div class="button-group">
+
+                <a
+                    href="https://www.twitch.tv/rae_raeee_"
+                    class="btn btn-primary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Find me on Twitch
+                </a>
+
+                <a
+                    href="/socials.html"
+                    class="btn btn-secondary"
+                >
+                    Find my socials
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+{% endblock %}
+
+
+{% block scripts %}
+
+    <script src="/assets/js/calendar.js" defer></script>
+
+{% endblock %}

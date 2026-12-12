@@ -1,0 +1,30 @@
+
+<header class="page-header">
+
+    <div class="container">
+
+        <div class="page-header-content">
+
+            {% if eyebrow %}
+
+                <span class="eyebrow">
+                    {{ eyebrow }}
+                </span>
+
+            {% endif %}
+
+            <h1>{{ heading or title }}</h1>
+
+            {% if description %}
+
+                <p class="page-description">
+                    {{ description }}
+                </p>
+
+            {% endif %}
+
+        </div>
+
+    </div>
+
+</header>

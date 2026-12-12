@@ -1,0 +1,844 @@
+---
+title: Coaching
+permalink: /coaching.html
+eyebrow: Learn. Improve. Compete.
+heading: THE FINALS Coaching.
+description: Individual and team coaching focused on improving game sense, positioning, communication, decision-making, and overall consistency.
+
+coachingExperience:
+    - value: Thousands
+      label: Hours played
+      icon: clock
+      description: Extensive experience with maps, weapons, gadgets, specializations, team compositions, and changing metas.
+
+    - value: High Diamond / Ruby
+      label: Ranked experience
+      icon: trophy
+      description: Consistently reaching High Diamond or Ruby across multiple seasons, with experience in higher-level ranked gameplay.
+
+    - value: Hundreds
+      label: Hours coaching
+      icon: users
+      description: Experience coaching players across a wide range of skill levels, from Bronze, Silver, and Gold to more experienced players.
+
+coachingFocus:
+    - name: Game Sense
+      icon: brain
+      description: Improve your understanding of when to fight, when to disengage, when to rotate, and how to read the overall flow of a match.
+
+    - name: Positioning
+      icon: position
+      description: Work on where you should be during fights, how to use cover and elevation, and how to avoid unnecessary exposure.
+
+    - name: Communication
+      icon: message
+      description: Improve callouts, information sharing, team coordination, and clear communication without overloading your teammates.
+
+    - name: Decision-Making
+      icon: decision
+      description: Review the choices you make during fights, rotations, cashouts, revives, and other high-pressure situations.
+
+    - name: Loadouts & Roles
+      icon: shield
+      description: Discuss weapons, gadgets, specializations, team roles, and how your loadout fits your preferred playstyle.
+
+    - name: Teamplay
+      icon: users
+      description: Improve full-team coordination, spacing, role balance, target focus, and how your team works together as a unit.
+
+coachingSessions:
+    - name: Live Gameplay Coaching
+      icon: gamepad
+      description: I watch you play and provide feedback during or immediately after gameplay. This works well for identifying habits, positioning issues, and decision-making in real situations.
+
+    - name: VOD Review
+      icon: video
+      description: We review recorded gameplay together and pause to discuss specific decisions, mistakes, strengths, and alternative options.
+
+    - name: Strategy Discussion
+      icon: message
+      description: Sessions can focus on theory, team strategy, loadouts, map approach, or questions you want to discuss in depth.
+
+    - name: Mixed Session
+      icon: layers
+      description: We can combine live coaching, VOD review, and strategy discussion within the same session.
+
+coachingProcess:
+    - number: "01"
+      name: Tell me your goals
+      description: Let me know what you're struggling with, what rank or level you're playing at, and what you want to get out of the session.
+
+    - number: "02"
+      name: Pick a session type
+      description: Choose live coaching, VOD review, strategy discussion, or a combination of these approaches.
+
+    - number: "03"
+      name: Schedule a time
+      description: We'll choose a time that works for both of us and decide how long you'd like the session to be.
+
+    - number: "04"
+      name: Coaching session
+      description: We'll work through your gameplay, questions, habits, and decisions together.
+
+coachingFaq:
+    - question: Can you coach a full team?
+      answer: Yes. The session price is the same whether I'm coaching one player or a full team.
+
+    - question: Do I need recorded gameplay?
+      answer: No. VOD review is only one option. We can also do live coaching or focus on strategy and questions.
+
+    - question: What skill levels do you coach?
+      answer: Coaching can be useful for a wide range of players, from people learning fundamentals to more experienced players looking to improve specific habits or team coordination.
+
+    - question: Can we focus on one specific problem?
+      answer: Absolutely. If you already know what you want to work on, we can focus the entire session around that area.
+
+    - question: Can I ask questions during the session?
+      answer: Yes. Questions and discussion are encouraged. The goal is not just to tell you what went wrong, but to help you understand why and what you can do differently.
+
+    - question: How do payments work?
+      answer: Payment is typically handled through PayPal, although other methods can be discussed if needed.
+---
+
+{% extends "base.njk" %}
+
+
+{% block styles %}
+
+    <link rel="stylesheet" href="/assets/css/pages/coaching.css">
+
+{% endblock %}
+
+
+{% block content %}
+
+
+<!-- ========================================
+     REUSABLE PAGE ICONS
+     ======================================== -->
+
+{% macro coachingIcon(name) %}
+
+    <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+    >
+
+        {% if name == "clock" %}
+
+            <circle cx="12" cy="12" r="9"></circle>
+            <path d="M12 7v5l3 2"></path>
+
+        {% elif name == "trophy" %}
+
+            <path d="M8 3h8v7a4 4 0 0 1-8 0Z"></path>
+            <path d="M8 5H4v2a4 4 0 0 0 4 4"></path>
+            <path d="M16 5h4v2a4 4 0 0 1-4 4"></path>
+            <path d="M12 14v5"></path>
+            <path d="M8 21h8"></path>
+
+        {% elif name == "users" %}
+
+            <circle cx="9" cy="7" r="3"></circle>
+            <path d="M3 21v-3a6 6 0 0 1 12 0v3"></path>
+            <path d="M16 4a3 3 0 0 1 0 6"></path>
+            <path d="M17 13a5 5 0 0 1 4 5v3"></path>
+
+        {% elif name == "brain" %}
+
+            <path d="M12 18V5"></path>
+            <path d="M12 5a3 3 0 0 0-6 0 4 4 0 0 0-2 7 4 4 0 0 0 4 7 3 3 0 0 0 4-1"></path>
+            <path d="M12 5a3 3 0 0 1 6 0 4 4 0 0 1 2 7 4 4 0 0 1-4 7 3 3 0 0 1-4-1"></path>
+
+        {% elif name == "position" %}
+
+            <circle cx="12" cy="12" r="8"></circle>
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M12 2v3M12 19v3M2 12h3M19 12h3"></path>
+
+        {% elif name == "message" %}
+
+            <path d="M21 11a8 8 0 0 1-8 8H5l-3 3v-9a8 8 0 0 1 8-8h3a8 8 0 0 1 8 6Z"></path>
+            <path d="M7 10h9M7 14h6"></path>
+
+        {% elif name == "decision" %}
+
+            <circle cx="6" cy="4" r="2"></circle>
+            <circle cx="6" cy="20" r="2"></circle>
+            <circle cx="18" cy="8" r="2"></circle>
+            <path d="M6 6v12"></path>
+            <path d="M6 15a7 7 0 0 1 7-7h3"></path>
+
+        {% elif name == "shield" %}
+
+            <path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6Z"></path>
+            <path d="m9 12 2 2 4-4"></path>
+
+        {% elif name == "gamepad" %}
+
+            <rect x="2" y="6" width="20" height="12" rx="5"></rect>
+            <path d="M6 12h4M8 10v4"></path>
+            <path d="M16 11h.01M18 13h.01"></path>
+
+        {% elif name == "video" %}
+
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <path d="m10 8 6 4-6 4Z"></path>
+
+        {% elif name == "layers" %}
+
+            <path d="m12 2 10 5-10 5L2 7Z"></path>
+            <path d="m2 12 10 5 10-5"></path>
+            <path d="m2 17 10 5 10-5"></path>
+
+        {% endif %}
+
+    </svg>
+
+{% endmacro %}
+
+
+<!-- ========================================
+     COACHING HERO
+     ======================================== -->
+
+<header class="page-header coaching-hero">
+
+    <div class="container">
+
+        <div class="coaching-hero-layout">
+
+            <div class="page-header-content">
+
+                <span class="eyebrow">
+                    {{ eyebrow }}
+                </span>
+
+                <h1>{{ heading }}</h1>
+
+                <p class="page-description">
+                    {{ description }}
+                </p>
+
+                <p class="coaching-hero-description">
+                    Sessions can be done through live gameplay
+                    coaching, VOD review, strategy discussion,
+                    or a combination depending on what you
+                    want to work on.
+                </p>
+
+                <div class="button-group">
+
+                    <a
+                        href="#pricing"
+                        class="btn btn-primary"
+                    >
+                        Explore sessions
+                    </a>
+
+                    <a
+                        href="#experience"
+                        class="btn btn-secondary"
+                    >
+                        My experience
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="coaching-game-emblem">
+
+                <img
+                    src="/assets/img/gameicons/finals.webp"
+                    alt=""
+                    width="160"
+                    height="160"
+                    decoding="async"
+                >
+
+                <span>THE FINALS</span>
+
+                <p>Individual &amp; team coaching</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- ========================================
+     COACHING EXPERIENCE
+     ======================================== -->
+
+<section class="section coaching-experience" id="experience">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                A little about my background
+            </span>
+
+            <h2>Experience behind the coaching.</h2>
+
+            <p>
+                My experience goes beyond individual mechanics.
+                I have extensive knowledge of the game's meta,
+                maps, team compositions, positioning, rotations,
+                objective play, and the way matches develop
+                and change over time.
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-3">
+
+            {% for experience in coachingExperience %}
+
+                <article class="card coaching-experience-card">
+
+                    <div class="card-body">
+
+                        <div class="card-icon">
+
+                            {{ coachingIcon(experience.icon) }}
+
+                        </div>
+
+                        <span class="coaching-experience-value">
+                            {{ experience.value }}
+                        </span>
+
+                        <h3 class="coaching-experience-label">
+                            {{ experience.label }}
+                        </h3>
+
+                        <p class="card-description">
+                            {{ experience.description }}
+                        </p>
+
+                    </div>
+
+                </article>
+
+            {% endfor %}
+
+        </div>
+
+
+        <!-- Coaching Philosophy -->
+
+        <div class="coaching-philosophy">
+
+            <span class="eyebrow">
+                My coaching philosophy
+            </span>
+
+            <h2>Understanding why matters.</h2>
+
+            <p>
+                Coaching does not mean I expect you — or myself —
+                to play perfectly. Everyone misses shots
+                and makes mistakes.
+            </p>
+
+            <p>
+                My focus as a coach is recognizing
+                <strong>why</strong> something worked or failed,
+                identifying patterns in your gameplay, and
+                helping you make better decisions consistently.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     COACHING FOCUS
+     ======================================== -->
+
+<section class="section coaching-focus" id="coaching-focus">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Areas of improvement
+            </span>
+
+            <h2>What we can work on.</h2>
+
+            <p>
+                Sessions are tailored to your individual
+                needs, whether you're learning the fundamentals
+                or refining specific aspects of your gameplay.
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-3">
+
+            {% for focus in coachingFocus %}
+
+                <article class="card coaching-focus-card">
+
+                    <div class="card-body">
+
+                        <div class="card-icon">
+
+                            {{ coachingIcon(focus.icon) }}
+
+                        </div>
+
+                        <h3 class="card-title">
+                            {{ focus.name }}
+                        </h3>
+
+                        <p class="card-description">
+                            {{ focus.description }}
+                        </p>
+
+                    </div>
+
+                </article>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     SESSION TYPES
+     ======================================== -->
+
+<section class="section coaching-session-types" id="session-types">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Flexible coaching sessions
+            </span>
+
+            <h2>Choose how we work together.</h2>
+
+            <p>
+                Sessions can be structured around what
+                helps you most. You don't need to commit
+                to a single coaching format.
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-2">
+
+            {% for session in coachingSessions %}
+
+                <article class="card coaching-session-card">
+
+                    <div class="card-body">
+
+                        <div class="card-icon">
+
+                            {{ coachingIcon(session.icon) }}
+
+                        </div>
+
+                        <h3 class="card-title">
+                            {{ session.name }}
+                        </h3>
+
+                        <p class="card-description">
+                            {{ session.description }}
+                        </p>
+
+                    </div>
+
+                </article>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     COACHING PRICING
+     ======================================== -->
+
+<section class="section coaching-pricing" id="pricing">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Fixed session pricing
+            </span>
+
+            <h2>Find the right session.</h2>
+
+            <p>
+                Choose the session length that best fits
+                what you'd like to accomplish.
+                All prices are listed in USD.
+            </p>
+
+        </div>
+
+
+        {% for service in services %}
+
+            {% if service.id == "coaching" %}
+
+                <div class="grid grid-3">
+
+                    {% for package in service.packages %}
+
+                        <article class="card coaching-price-card">
+
+                            <div class="card-body">
+
+                                <span class="eyebrow">
+                                    {{ package.name }} Session
+                                </span>
+
+                                <h3 class="coaching-duration">
+
+                                    {{ package.duration }}
+
+                                    {% if package.duration == 1 %}
+                                        Hour
+                                    {% else %}
+                                        Hours
+                                    {% endif %}
+
+                                </h3>
+
+
+                                <div class="coaching-price">
+
+                                    ${{ package.price }}
+
+                                    <span>USD</span>
+
+                                </div>
+
+                                <p class="coaching-price-note">
+                                    Per session
+                                </p>
+
+
+                                <ul class="coaching-package-features">
+
+                                    {% for feature in package.features %}
+
+                                        <li>
+
+                                            <svg
+                                                viewBox="0 0 24 24"
+                                                fill="none"
+                                                stroke="currentColor"
+                                                stroke-width="2"
+                                                stroke-linecap="round"
+                                                stroke-linejoin="round"
+                                                aria-hidden="true"
+                                            >
+                                                <path d="m5 12 4 4L19 6"></path>
+                                            </svg>
+
+                                            <span>{{ feature }}</span>
+
+                                        </li>
+
+                                    {% endfor %}
+
+                                </ul>
+
+
+                                <div class="coaching-price-actions">
+
+                                    <a
+                                        href="mailto:RaeRaeeeTTV@gmail.com?subject=THE%20FINALS%20Coaching%20-%20{{ package.duration }}%20Hour%20Session"
+                                        class="btn btn-secondary btn-block"
+                                    >
+                                        Request session
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    {% endfor %}
+
+                </div>
+
+            {% endif %}
+
+        {% endfor %}
+
+
+        <!-- Individual and Team Pricing -->
+
+        <div class="coaching-team-note">
+
+            <div class="card-icon">
+
+                {{ coachingIcon("users") }}
+
+            </div>
+
+            <div>
+
+                <h3>One player or a full team.</h3>
+
+                <p>
+                    Session pricing covers either an individual
+                    player or a full team. You don't need to
+                    purchase a separate session for each
+                    member of your team.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     COACHING PROCESS
+     ======================================== -->
+
+<section class="section coaching-process" id="process">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Getting started
+            </span>
+
+            <h2>How coaching works.</h2>
+
+            <p>
+                Every session begins with understanding
+                what you want to improve.
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-4">
+
+            {% for step in coachingProcess %}
+
+                <article class="card coaching-process-card">
+
+                    <div class="card-body">
+
+                        <span class="coaching-step-number">
+                            {{ step.number }}
+                        </span>
+
+                        <h3 class="card-title">
+                            {{ step.name }}
+                        </h3>
+
+                        <p class="card-description">
+                            {{ step.description }}
+                        </p>
+
+                    </div>
+
+                </article>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     FREQUENTLY ASKED QUESTIONS
+     ======================================== -->
+
+<section class="section coaching-faq" id="faq">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Before getting started
+            </span>
+
+            <h2>Frequently asked questions.</h2>
+
+            <p>
+                A few things you might want to know
+                before requesting a coaching session.
+            </p>
+
+        </div>
+
+
+        <div class="faq-list">
+
+            {% for faq in coachingFaq %}
+
+                <details class="faq-item">
+
+                    <summary>
+                        {{ faq.question }}
+                    </summary>
+
+                    <div class="faq-answer">
+
+                        <p>{{ faq.answer }}</p>
+
+                    </div>
+
+                </details>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     COACHING INQUIRIES
+     ======================================== -->
+
+<section class="section-compact coaching-contact" id="contact">
+
+    <div class="container">
+
+        <div class="coaching-contact-panel">
+
+            <div class="coaching-contact-content">
+
+                <span class="eyebrow">
+                    Let's work together
+                </span>
+
+                <h2>Ready to improve? &#9825;</h2>
+
+                <p>
+                    Interested in coaching? Send me a message
+                    with a little information about yourself
+                    and what you'd like to accomplish.
+                </p>
+
+                <p>
+                    It helps to include:
+                </p>
+
+                <ul class="coaching-inquiry-list">
+
+                    <li>Your preferred session length</li>
+                    <li>Individual or team coaching</li>
+                    <li>Your current rank or experience level</li>
+                    <li>What you'd most like to improve</li>
+                    <li>Your preferred coaching format</li>
+
+                </ul>
+
+                <p>
+                    You don't need to have everything figured
+                    out before contacting me. We can discuss
+                    what would work best for you.
+                </p>
+
+            </div>
+
+
+            <div class="coaching-contact-actions">
+
+                <img
+                    src="/assets/img/logos/email.webp"
+                    alt=""
+                    width="56"
+                    height="56"
+                    loading="lazy"
+                    decoding="async"
+                >
+
+                <h3>Request coaching</h3>
+
+                <a
+                    href="mailto:RaeRaeeeTTV@gmail.com"
+                    class="coaching-contact-address"
+                >
+                    RaeRaeeeTTV@gmail.com
+                </a>
+
+                <a
+                    href="mailto:RaeRaeeeTTV@gmail.com?subject=THE%20FINALS%20Coaching%20Inquiry"
+                    class="btn btn-primary btn-block"
+                >
+                    Send an inquiry
+                </a>
+
+                <a
+                    href="/calendar.html"
+                    class="btn btn-secondary btn-block"
+                >
+                    View my calendar
+                </a>
+
+                <a
+                    href="/socials.html"
+                    class="btn btn-ghost btn-block"
+                >
+                    Other contact information
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+{% endblock %}

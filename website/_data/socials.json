@@ -1,0 +1,74 @@
+[
+    {
+        "id": "twitch",
+        "name": "Twitch",
+        "handle": "RaeRaeeeTTV",
+        "description": "Come hang out during my live streams, watch some games, and chat with the community.",
+        "icon": "twitchlogo.webp",
+        "url": "https://www.twitch.tv/rae_raeee_",
+        "label": "Watch on Twitch"
+    },
+    {
+        "id": "stoatacc",
+        "name": "Stoat",
+        "handle": "Rae's Treehouse",
+        "description": "Join the Treehouse community, meet new friends, and stay connected outside of streams.",
+        "icon": "stoatlogo.webp",
+        "url": "https://stt.gg/W2KPVDfk",
+        "label": "Join the Treehouse"
+    },
+    {
+        "id": "instagram",
+        "name": "Instagram",
+        "handle": "@rayyyy_2004",
+        "description": "A little glimpse into my life outside of gaming and streaming.",
+        "icon": "instagramlogo.webp",
+        "url": "https://www.instagram.com/rayyyy_2004/",
+        "label": "Visit Instagram"
+    },
+    {
+        "id": "tiktok",
+        "name": "TikTok",
+        "handle": "@raymorr_2004",
+        "description": "Find me on TikTok for short-form content and little moments.",
+        "icon": "tiktoklogo.webp",
+        "url": "https://www.tiktok.com/@raymorr_2004",
+        "label": "Visit TikTok"
+    },
+    {
+        "id": "steam",
+        "name": "Steam",
+        "handle": "My Steam profile",
+        "description": "Explore my Steam profile and see what games I've been playing.",
+        "icon": "steamicon.webp",
+        "url": "https://steamcommunity.com/profiles/76561199574410173/",
+        "label": "View Steam profile"
+    },
+    {
+        "id": "epicgames",
+        "name": "Epic Games",
+        "handle": "My Epic Games profile",
+        "description": "Find my Epic Games profile and connect with me through the platform.",
+        "icon": "epicgames.webp",
+        "url": "https://launcher.store.epicgames.com/u/dd68de5b847d4d90a227fa8dbc267464",
+        "label": "View Epic profile"
+    },
+    {
+        "id": "xbox",
+        "name": "Xbox",
+        "handle": "RaeRaeeeTTV",
+        "description": "Connect with me through my Xbox gaming profile.",
+        "icon": "xboxlogo.webp",
+        "url": "https://www.xbox.com/en-US/play/user/RaeRaeeeTTV",
+        "label": "View Xbox profile"
+    },
+    {
+        "id": "reddit",
+        "name": "Reddit",
+        "handle": "u/rayyy2004",
+        "description": "Find me on Reddit, where I explore different interests and communities.",
+        "icon": "redditlogo.webp",
+        "url": "https://www.reddit.com/user/rayyy2004/",
+        "label": "Visit Reddit"
+    }
+]

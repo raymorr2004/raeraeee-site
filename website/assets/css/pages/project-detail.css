@@ -1,0 +1,384 @@
+/* ========================================
+   THE TREEHOUSE
+   Individual Project Styles
+   ======================================== */
+
+
+/* ========================================
+   BACK NAVIGATION
+   ======================================== */
+
+.project-back-navigation {
+    padding-top: var(--space-4);
+}
+
+.project-back-link {
+    display: inline-flex;
+    align-items: center;
+
+    gap: var(--space-2);
+
+    min-height: 44px;
+
+    font-size: var(--font-sm);
+    font-weight: var(--weight-medium);
+}
+
+.project-back-link svg {
+    width: 18px;
+    height: 18px;
+
+    flex-shrink: 0;
+}
+
+
+/* ========================================
+   PROJECT OVERVIEW
+   ======================================== */
+
+.project-overview-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: var(--space-5);
+    align-items: start;
+}
+
+.project-main-preview {
+    min-width: 0;
+
+    padding: var(--space-3);
+}
+
+.project-main-preview a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: var(--space-3);
+
+    background: var(--color-background);
+
+    border-radius: var(--radius-md);
+}
+
+.project-main-preview img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    max-height: 550px;
+
+    object-fit: contain;
+}
+
+.preview-caption {
+    margin: var(--space-3) 0 0;
+
+    color: var(--color-text-muted);
+
+    font-size: var(--font-xs);
+    text-align: center;
+}
+
+
+/* ========================================
+   PRODUCT INFORMATION
+   ======================================== */
+
+.project-information .card-body {
+    gap: var(--space-4);
+
+    padding: var(--space-5);
+}
+
+.project-information h2 {
+    margin: 0;
+
+    font-size: var(--font-2xl);
+}
+
+.detail-price {
+    display: flex;
+    align-items: baseline;
+
+    gap: var(--space-2);
+
+    color: var(--color-primary);
+
+    font-size: var(--font-4xl);
+    font-weight: var(--weight-semibold);
+
+    line-height: 1.2;
+}
+
+.detail-currency {
+    color: var(--color-text-muted);
+
+    font-size: var(--font-sm);
+    font-weight: var(--weight-normal);
+}
+
+.detail-tags {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: var(--space-2);
+}
+
+.detail-tag {
+    display: inline-flex;
+
+    padding: var(--space-1) var(--space-3);
+
+    background: var(--color-surface-accent);
+    color: var(--color-primary);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-full);
+
+    font-size: var(--font-xs);
+    font-weight: var(--weight-medium);
+}
+
+.customization-note {
+    margin: 0;
+
+    color: var(--color-text-muted);
+
+    font-size: var(--font-sm);
+}
+
+
+/* ========================================
+   PROJECT DESCRIPTION
+   ======================================== */
+
+.project-description-section,
+.project-features-section,
+.project-gallery-section,
+.project-requirements-section {
+    border-top: 1px solid var(--color-border-subtle);
+}
+
+.project-description-content {
+    max-width: 900px;
+
+    color: var(--color-text-muted);
+
+    font-size: var(--font-base);
+    line-height: 1.8;
+}
+
+.project-description-content p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ========================================
+   APPLICATION FEATURES
+   ======================================== */
+
+.project-feature-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: var(--space-3);
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+.project-feature {
+    display: flex;
+    align-items: flex-start;
+
+    gap: var(--space-3);
+    padding: var(--space-4);
+
+    background: var(--color-surface);
+
+    border: 1px solid var(--color-border-subtle);
+    border-radius: var(--radius-md);
+}
+
+.project-feature svg {
+    width: 20px;
+    height: 20px;
+
+    margin-top: 3px;
+
+    color: var(--color-primary);
+
+    flex-shrink: 0;
+}
+
+.project-feature span {
+    min-width: 0;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* ========================================
+   SCREENSHOT GALLERY
+   ======================================== */
+
+.project-screenshot {
+    margin: 0;
+
+    overflow: hidden;
+}
+
+.project-screenshot a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    aspect-ratio: 16 / 10;
+
+    padding: var(--space-3);
+
+    background: var(--color-background);
+
+    border-bottom: 1px solid var(--color-border);
+}
+
+.project-screenshot img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+.project-screenshot figcaption {
+    padding: var(--space-3);
+
+    color: var(--color-text-muted);
+
+    font-size: var(--font-sm);
+    text-align: center;
+}
+
+
+/* ========================================
+   REQUIREMENTS
+   ======================================== */
+
+.project-requirements-list {
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--space-3);
+
+    margin: 0;
+    padding-left: var(--space-5);
+
+    color: var(--color-text-muted);
+}
+
+.project-requirements-list li::marker {
+    color: var(--color-primary);
+}
+
+
+/* ========================================
+   CONTACT PANEL
+   ======================================== */
+
+.project-contact-panel {
+    display: flex;
+    flex-direction: column;
+
+    gap: var(--space-5);
+    padding: var(--space-5);
+
+    background: linear-gradient(
+        135deg,
+        var(--color-surface),
+        var(--color-surface-accent)
+    );
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+.project-contact-content {
+    max-width: 700px;
+}
+
+.project-contact-content h2 {
+    margin-bottom: var(--space-3);
+}
+
+.project-contact-content p {
+    margin-bottom: 0;
+
+    color: var(--color-text-muted);
+}
+
+
+/* ========================================
+   RESPONSIVE STYLES
+   ======================================== */
+
+@media (min-width: 641px) {
+
+    .project-feature-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .project-contact-panel {
+        padding: var(--space-6);
+    }
+
+    .project-information .card-body {
+        padding: var(--space-6);
+    }
+
+}
+
+
+@media (min-width: 1025px) {
+
+    .project-overview-layout {
+        grid-template-columns:
+            minmax(0, 1.5fr)
+            minmax(0, 1fr);
+
+        gap: var(--space-6);
+    }
+
+    .project-contact-panel {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+
+        gap: var(--space-6);
+        padding: var(--space-7);
+    }
+
+    .project-contact-content {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .project-contact-panel .button-group {
+        flex-shrink: 0;
+    }
+
+}
+
+
+@media (min-width: 1201px) {
+
+    .project-feature-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}

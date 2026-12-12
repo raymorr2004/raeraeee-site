@@ -1,0 +1,140 @@
+[
+    {
+        "id": "websites",
+        "name": "Website Development",
+        "description": "Custom websites built around your content, branding, functionality, and individual requirements.",
+        "url": "/websites.html",
+        "packages": [
+            {
+                "id": "basic",
+                "name": "Basic",
+                "price": 90,
+                "features": [
+                    "Around 5 custom pages",
+                    "Responsive design for phones, tablets, and desktop",
+                    "Clean, consistent styling throughout the site",
+                    "Basic interactivity where needed",
+                    "Image optimization and performance-focused layout"
+                ]
+            },
+            {
+                "id": "standard",
+                "name": "Standard",
+                "price": 120,
+                "features": [
+                    "Everything included in Basic",
+                    "Typically around 10–15 pages",
+                    "Interactive forms, buttons, and dynamic content",
+                    "Enhanced visual polish and performance improvements",
+                    "Two rounds of revisions included"
+                ]
+            },
+            {
+                "id": "advanced",
+                "name": "Advanced",
+                "price": null,
+                "features": [
+                    "Everything included in Basic and Standard",
+                    "Large or highly customized websites",
+                    "Calendars, event systems, booking forms, and custom features",
+                    "Personal deployment assistance",
+                    "Domain, DNS, and hosting walkthroughs",
+                    "Custom quote based on project scope"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "web-apps",
+        "name": "Interactive Web Apps",
+        "description": "Custom browser-based applications, OBS overlays, interactive tools, and data-driven streaming utilities.",
+        "url": "/custom-projects.html",
+        "packages": [
+            {
+                "id": "basic",
+                "name": "Basic",
+                "price": 110,
+                "features": [
+                    "Manual input or one live data source",
+                    "OBS-ready when applicable",
+                    "Branded interface to match your stream or project",
+                    "Setup guide included",
+                    "Deployment assistance included"
+                ]
+            },
+            {
+                "id": "standard",
+                "name": "Standard",
+                "price": 140,
+                "features": [
+                    "Everything included in Basic",
+                    "Basic control panel",
+                    "Customizable theme presets",
+                    "Two rounds of revisions included"
+                ]
+            },
+            {
+                "id": "advanced",
+                "name": "Advanced",
+                "price": null,
+                "features": [
+                    "Everything included in Basic and Standard",
+                    "Custom applications scoped to your requirements",
+                    "Multiple data sources and real-time updates",
+                    "Dashboards, authentication, and custom workflows",
+                    "Deployment assistance and documentation",
+                    "Custom quote based on project scope"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "coaching",
+        "name": "THE FINALS Coaching",
+        "description": "Personalized coaching focused on game sense, positioning, communication, strategy, and decision-making.",
+        "url": "/coaching.html",
+        "packages": [
+            {
+                "id": "basic",
+                "name": "Basic",
+                "price": 15,
+                "duration": 1,
+                "features": [
+                    "One-hour coaching session",
+                    "Ideal for quick improvement sessions",
+                    "Focus on one or two key areas",
+                    "Live coaching or VOD review",
+                    "Session price covers individuals or full teams"
+                ]
+            },
+            {
+                "id": "standard",
+                "name": "Standard",
+                "price": 25,
+                "duration": 2,
+                "features": [
+                    "Two-hour coaching session",
+                    "Everything included in Basic",
+                    "More time for practice and discussion",
+                    "Deeper individual or team review",
+                    "Multiple gameplay reviews or extended live coaching",
+                    "Session price covers individuals or full teams"
+                ]
+            },
+            {
+                "id": "advanced",
+                "name": "Advanced",
+                "price": 40,
+                "duration": 3,
+                "features": [
+                    "Three-hour coaching session",
+                    "Everything included in Basic and Standard",
+                    "Comprehensive coaching tailored to your goals",
+                    "Multiple topics, strategies, and gameplay scenarios",
+                    "Multiple gameplay reviews or extended live coaching",
+                    "Session price covers individuals or full teams"
+                ]
+            }
+        ]
+    }
+]

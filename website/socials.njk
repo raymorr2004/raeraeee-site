@@ -1,0 +1,235 @@
+---
+title: Socials
+permalink: /socials.html
+eyebrow: Connect with me
+heading: Find me elsewhere.
+description: The Treehouse isn't the only place you can find me. Come say hello and stay connected!
+---
+
+{% extends "base.njk" %}
+
+
+{% block styles %}
+
+    <link rel="stylesheet" href="/assets/css/pages/socials.css">
+
+{% endblock %}
+
+
+{% block content %}
+
+
+{% include "page-header.njk" %}
+
+
+<!-- ========================================
+     SOCIAL MEDIA COLLECTION
+     ======================================== -->
+
+<section class="section socials-collection">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Around the internet
+            </span>
+
+            <h2>My socials.</h2>
+
+            <p>
+                Whether you're here to drop a follow,
+                join the Treehouse community, or just
+                see where else I hang out, I'm glad
+                you made it!
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-4">
+
+            {% for social in socials %}
+
+                <article class="card social-card" id="{{ social.id }}">
+
+                    <div class="card-body">
+
+
+                        <!-- Platform Identity -->
+
+                        <div class="social-identity">
+
+                            <img
+                                src="/assets/img/logos/{{ social.icon }}"
+                                alt=""
+                                class="social-icon"
+                                width="80"
+                                height="80"
+                                loading="lazy"
+                                decoding="async"
+                            >
+
+                            <h3 class="social-title">
+                                {{ social.name }}
+                            </h3>
+
+                            <span class="social-handle">
+                                {{ social.handle }}
+                            </span>
+
+                        </div>
+
+
+                        <!-- Platform Description -->
+
+                        <p class="social-description">
+                            {{ social.description }}
+                        </p>
+
+
+                        <!-- Platform Link -->
+
+                        <div class="social-actions">
+
+                            <a
+                                href="{{ social.url }}"
+                                class="btn btn-secondary btn-block"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+
+                                {{ social.label }}
+
+                                <svg
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    aria-hidden="true"
+                                >
+                                    <path d="M13 5h6v6"></path>
+                                    <path d="M19 5l-9 9"></path>
+                                    <path d="M19 13v6H5V5h6"></path>
+                                </svg>
+
+                            </a>
+
+                        </div>
+
+
+                    </div>
+
+                </article>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     EMAIL AND CONTACT
+     ======================================== -->
+
+<section class="section-compact socials-contact">
+
+    <div class="container">
+
+        <div class="social-contact-panel">
+
+
+            <div class="social-contact-content">
+
+                <img
+                    src="/assets/img/logos/email.webp"
+                    alt=""
+                    class="contact-icon"
+                    width="64"
+                    height="64"
+                    loading="lazy"
+                    decoding="async"
+                >
+
+                <div>
+
+                    <span class="eyebrow">
+                        Direct communication
+                    </span>
+
+                    <h2>Get in touch. &#9825;</h2>
+
+                    <p>
+                        If you're experiencing technical issues
+                        with the website, have concerns, or would
+                        like to discuss a collaboration or project,
+                        email is the best way to reach me directly.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div
+                class="social-contact-actions"
+                data-copy-container
+            >
+
+                <a
+                    href="mailto:RaeRaeeeTTV@gmail.com"
+                    class="contact-address"
+                >
+                    RaeRaeeeTTV@gmail.com
+                </a>
+
+                <div class="button-group">
+
+                    <a
+                        href="mailto:RaeRaeeeTTV@gmail.com"
+                        class="btn btn-primary"
+                    >
+                        Send an email
+                    </a>
+
+                    <button
+                        type="button"
+                        class="btn btn-secondary"
+                        data-copy="RaeRaeeeTTV@gmail.com"
+                        hidden
+                    >
+                        Copy email
+                    </button>
+
+                </div>
+
+                <p
+                    class="copy-status"
+                    role="status"
+                    aria-live="polite"
+                ></p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+{% endblock %}
+
+
+{% block scripts %}
+
+    <script src="/assets/js/clipboard.js" defer></script>
+
+{% endblock %}

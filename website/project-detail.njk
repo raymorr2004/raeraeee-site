@@ -1,0 +1,452 @@
+---
+pagination:
+    data: projects
+    size: 1
+    alias: project
+
+permalink: "/projects/{{ project.id }}/index.html"
+
+eleventyComputed:
+    title: "{{ project.name }}"
+    heading: "{{ project.name }}."
+    eyebrow: "{{ project.category }}"
+    description: "{{ project.summary }}"
+---
+
+{% extends "base.njk" %}
+
+
+{% block styles %}
+
+    <link rel="stylesheet" href="/assets/css/pages/project-detail.css">
+
+{% endblock %}
+
+
+{% block content %}
+
+
+{% include "page-header.njk" %}
+
+
+<!-- ========================================
+     PROJECT NAVIGATION
+     ======================================== -->
+
+<div class="container project-back-navigation">
+
+    <a href="/finished-projects.html" class="project-back-link">
+
+        <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+        >
+            <path d="m12 19-7-7 7-7"></path>
+            <path d="M5 12h14"></path>
+        </svg>
+
+        Back to finished projects
+
+    </a>
+
+</div>
+
+
+<!-- ========================================
+     PROJECT OVERVIEW
+     ======================================== -->
+
+<section class="section-compact project-overview">
+
+    <div class="container">
+
+        <div class="project-overview-layout">
+
+
+            <!-- Main Screenshot -->
+
+            <div class="card project-main-preview">
+
+                <a
+                    href="/assets/img/portfolio/{{ project.thumbnail }}"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    <img
+                        src="/assets/img/portfolio/{{ project.thumbnail }}"
+                        alt="{{ project.name }} application preview"
+                        decoding="async"
+                    >
+
+                </a>
+
+                <p class="preview-caption">
+                    Select the image to view it at full size.
+                </p>
+
+            </div>
+
+
+            <!-- Product Information -->
+
+            <article class="card project-information">
+
+                <div class="card-body">
+
+                    <span class="eyebrow">
+                        Standard version
+                    </span>
+
+                    <h2>{{ project.name }}</h2>
+
+
+                    <div class="detail-price">
+
+                        ${{ project.price }}
+
+                        <span class="detail-currency">
+                            {{ project.currency }}
+                        </span>
+
+                    </div>
+
+
+                    <p class="text-muted">
+                        Includes the standard finished version
+                        of the application shown here.
+                    </p>
+
+
+                    <div class="detail-tags">
+
+                        {% for tag in project.tags %}
+
+                            <span class="detail-tag">
+                                {{ tag }}
+                            </span>
+
+                        {% endfor %}
+
+                    </div>
+
+
+                    <a
+                        href="mailto:{{ project.contactEmail }}?subject={{ project.name | urlencode }}%20Inquiry"
+                        class="btn btn-primary btn-block"
+                    >
+                        Ask about {{ project.name }}
+                    </a>
+
+
+                    <a
+                        href="/finished-projects.html#purchase-info"
+                        class="btn btn-secondary btn-block"
+                    >
+                        How purchasing works
+                    </a>
+
+
+                    {% if project.customizable %}
+
+                        <p class="customization-note">
+
+                            Visual customization or additional
+                            functionality can be discussed
+                            separately and may affect the price.
+
+                        </p>
+
+                    {% endif %}
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     DESCRIPTION
+     ======================================== -->
+
+<section class="section project-description-section">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                About the application
+            </span>
+
+            <h2>What is {{ project.name }}?</h2>
+
+        </div>
+
+
+        <div class="project-description-content">
+
+            {% for paragraph in project.description %}
+
+                <p>{{ paragraph }}</p>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     APPLICATION FEATURES
+     ======================================== -->
+
+<section class="section project-features-section">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Functionality
+            </span>
+
+            <h2>What's included.</h2>
+
+        </div>
+
+
+        <ul class="project-feature-grid">
+
+            {% for feature in project.features %}
+
+                <li class="project-feature">
+
+                    <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                    >
+                        <path d="m5 12 4 4L19 6"></path>
+                    </svg>
+
+                    <span>{{ feature }}</span>
+
+                </li>
+
+            {% endfor %}
+
+        </ul>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     SCREENSHOT GALLERY
+     ======================================== -->
+
+{% if project.screenshots.length %}
+
+<section class="section project-gallery-section">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                A closer look
+            </span>
+
+            <h2>Application screenshots.</h2>
+
+            <p>
+                Screenshots show the standard version
+                of {{ project.name }}. Select an image
+                to view it at full size.
+            </p>
+
+        </div>
+
+
+        <div class="grid grid-3">
+
+            {% for screenshot in project.screenshots %}
+
+                <figure class="card project-screenshot">
+
+                    <a
+                        href="/assets/img/portfolio/{{ screenshot.image }}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+
+                        <img
+                            src="/assets/img/portfolio/{{ screenshot.image }}"
+                            alt="{{ screenshot.alt }}"
+                            loading="lazy"
+                            decoding="async"
+                        >
+
+                    </a>
+
+
+                    <figcaption>
+                        {{ screenshot.caption }}
+                    </figcaption>
+
+                </figure>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endif %}
+
+
+<!-- ========================================
+     REQUIREMENTS AND NOTES
+     ======================================== -->
+
+<section class="section project-requirements-section">
+
+    <div class="container">
+
+        <div class="section-header">
+
+            <span class="eyebrow">
+                Before getting started
+            </span>
+
+            <h2>Requirements and notes.</h2>
+
+        </div>
+
+
+        <div class="grid grid-2">
+
+            <article class="card">
+
+                <div class="card-body">
+
+                    <h3 class="card-title">
+                        Requirements
+                    </h3>
+
+                    <ul class="project-requirements-list">
+
+                        {% for requirement in project.requirements %}
+
+                            <li>{{ requirement }}</li>
+
+                        {% endfor %}
+
+                    </ul>
+
+                </div>
+
+            </article>
+
+
+            <article class="card">
+
+                <div class="card-body">
+
+                    <h3 class="card-title">
+                        Additional information
+                    </h3>
+
+                    {% for note in project.notes %}
+
+                        <p class="card-description">
+                            {{ note }}
+                        </p>
+
+                    {% endfor %}
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================
+     CONTACT PANEL
+     ======================================== -->
+
+<section class="section-compact">
+
+    <div class="container">
+
+        <div class="project-contact-panel">
+
+            <div class="project-contact-content">
+
+                <span class="eyebrow">
+                    Interested in this project?
+                </span>
+
+                <h2>Let's get in touch. &#9825;</h2>
+
+                <p>
+                    Let me know if you're interested in
+                    {{ project.name }}, have questions,
+                    or would like to discuss customization.
+                </p>
+
+            </div>
+
+
+            <div class="button-group">
+
+                <a
+                    href="mailto:{{ project.contactEmail }}?subject={{ project.name | urlencode }}%20Inquiry"
+                    class="btn btn-primary"
+                >
+                    Send an inquiry
+                </a>
+
+                <a
+                    href="/socials.html"
+                    class="btn btn-secondary"
+                >
+                    Contact information
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+{% endblock %}
